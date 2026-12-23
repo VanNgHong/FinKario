@@ -1,0 +1,119 @@
+{
+    "key": "2024-08-28-台华新材-国信证券",
+    "company": "台华新材",
+    "attributes": [
+        {
+            "head_entity": "台华新材",
+            "relation": " 公司代码",
+            "target_entity": [
+                "603055.SH"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 主要行业",
+            "target_entity": [
+                "纺织"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 投资评级",
+            "target_entity": [
+                "优于大市"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 当前股价",
+            "target_entity": [
+                "10.04元"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 市值",
+            "target_entity": [
+                "9519 百万元"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 目标股价",
+            "target_entity": [
+                "12.5-13.2 元"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 风险评估",
+            "target_entity": [
+                "原料价格大幅波动",
+                "新材料订单不及预期",
+                "化学法再生项目因技术问题延期",
+                "市场系统性风险"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 主要产品",
+            "target_entity": [
+                "锦纶长丝"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": " 研报机构",
+            "target_entity": [
+                "国信证券"
+            ]
+        },
+        {
+            "head_entity": "台华新材",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入",
+                    "盈利"
+                ]
+            },
+            "timeframe": "上半年",
+            "confidence": 0.8,
+            "reasoning": "上半年收入的显著增长可能直接导致了坯布面料子台华新材的盈利改善，因此可以推断出因果关系。",
+            "source_paragraph": "# 上半年收入增长 56%，坯布面料子公司盈利同比改善",
+            "driver_category": "Revenue",
+            "subject": "上半年收入增长 56%",
+            "object": "台华新材盈利同比改善"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母净利率"
+                ]
+            },
+            "timeframe": "第二季度",
+            "confidence": 0.8,
+            "reasoning": "政府补贴的减弱可能导致归母净利率的提升，尽管没有明确提到台华新材或产品，但归母净利率的变化是因果关系的核心",
+            "source_paragraph": "第二季度收入增长提速，归母净利率同环比提升。第二季度公司收入同比增长 $58.\\,7\\%$ 至19.5 亿元，在去年基数提升的基础上环比一季度提速；归母净利润同比增长 $152.4\\%$ 至2.7 亿元。第二季度毛利率、费用率趋势与上半年类似，毛利率同比提升3.0 百分点至 $24.\\,6\\%$ ，管理费用率同比-2.1 百分点至 $2.\\,5\\%$ ，其他费用率基本保持稳定。政府补贴影响在二季度减弱，归母净利率同比提升5.2 百分点、环比提升3.9 百分点至 $14.\\,1\\%$ 。",
+            "driver_category": "Revenue",
+            "subject": "政府补贴影响在二季度减弱",
+            "object": "归母净利率同比提升5.2 百分点、环比提升3.9 百分点至14.1%"
+        }
+    }
+}

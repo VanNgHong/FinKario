@@ -1,0 +1,65 @@
+[
+    {
+        "head_entity": "提取错误",
+        "relation": " 公司代码: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要交易所: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 投资评级: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 市值: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 目标股价: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要股东: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 风险评估: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要产品: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 研报机构",
+        "target_entity": [
+            "提取错误"
+        ]
+    }
+]

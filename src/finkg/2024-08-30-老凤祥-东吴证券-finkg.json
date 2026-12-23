@@ -1,0 +1,128 @@
+{
+    "key": "2024-08-30-老凤祥-东吴证券",
+    "company": "老凤祥",
+    "attributes": [
+        {
+            "head_entity": "老凤祥",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600612.SH"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 主要行业",
+            "target_entity": [
+                "服饰"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 当前股价",
+            "target_entity": [
+                "51.95元"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 市值",
+            "target_entity": [
+                "25805.40百万元"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 风险评估",
+            "target_entity": [
+                "金价波动风险",
+                "开店不及预期",
+                "终端需求不及预期"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 主要产品",
+            "target_entity": [
+                "黄金珠宝"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": " 研报机构",
+            "target_entity": [
+                "东吴证券"
+            ]
+        },
+        {
+            "head_entity": "老凤祥",
+            "relation": "机构点评数",
+            "target_entity": [
+                "3家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "指标": [
+                    "毛利率",
+                    "销售净利率"
+                ],
+                "外部因素": [
+                    "金价"
+                ]
+            },
+            "timeframe": "2024Q2",
+            "confidence": 0.88,
+            "reasoning": "原材料金价上涨可能带动销售端价格调整，从而改善毛利率",
+            "source_paragraph": "金价上涨带来毛利率大幅提升，拉动公司净利率提升",
+            "driver_category": "Revenue",
+            "subject": "金价上涨",
+            "object": "公司毛利率同比提升1.6pct，销售净利率同比提升0.6pct"
+        },
+        "事件2": {
+            "entities": {
+                "指标": [
+                    "收入",
+                    "利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.87,
+            "reasoning": "金价上涨可能抑制加盟商补货积极性，拖累公司整体业绩",
+            "source_paragraph": "2024 年上半年金价急涨对加盟商拿货节奏有一定影响，从而对收入和利润有一定影响",
+            "driver_category": "Revenue",
+            "subject": "金价急涨对加盟商拿货节奏产生影响",
+            "object": "对公司收入和利润造成一定影响"
+        },
+        "事件3": {
+            "entities": {
+                "指标": [
+                    "收入",
+                    "利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.83,
+            "reasoning": "子公司高增长有助于拉升母公司整体利润表现",
+            "source_paragraph": "上海老凤祥有限公司实现业绩稳定增长：重点子公司拆分来看，上海老凤祥有限公司 2024 年 H1 收入 397.7 亿元，同比-0.78%，利润总额 21.97亿元，同比+4.74%，工美有限公司收入 49 亿元，同比+61.4%，利润总额 2.56 亿元，同比+41%。",
+            "driver_category": "Revenue",
+            "subject": "子公司工美有限公司收入同比+61.4%，利润总额同比+41%",
+            "object": "带动公司整体利润增长"
+        }
+    }
+}

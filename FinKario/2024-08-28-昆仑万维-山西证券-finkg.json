@@ -1,0 +1,177 @@
+{
+    "key": "2024-08-28-昆仑万维-山西证券",
+    "company": "昆仑万维",
+    "attributes": [
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 公司代码",
+            "target_entity": [
+                "300418.SZ"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 主要行业",
+            "target_entity": [
+                "互联网"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入-A"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 当前股价",
+            "target_entity": [
+                "26.12元"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 市值",
+            "target_entity": [
+                "319.33亿"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 风险评估",
+            "target_entity": [
+                "AI 发展不及预期",
+                "政策风险",
+                "用户流失",
+                "投资业务波动"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 主要产品",
+            "target_entity": [
+                "天工 AI 智能助手",
+                "AI 社交产品 Linky",
+                "天工音乐服务",
+                "AI 流媒体音乐平台 Melodio",
+                "AI 音乐创作平台 Mureka",
+                "AI 短剧平台 SkyReels",
+                "Club Koala",
+                "ProjectG7"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": " 研报机构",
+            "target_entity": [
+                "山西证券"
+            ]
+        },
+        {
+            "head_entity": "昆仑万维",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "AI"
+                ],
+                "指标": [
+                    "利润"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "AI 投入及投资收益的变化直接影响了Q2的利润，虽然没有明确提到昆仑万维，但可以推测与AI相关的昆仑万维会受到影响。",
+            "source_paragraph": "AI 投入及投资收益扰动 Q2 利润，All in AI 战略稳步推进",
+            "driver_category": "Technology / Innovation",
+            "subject": "AI 投入及投资收益扰动",
+            "object": "Q2 利润"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "AI 研发"
+                ],
+                "指标": [
+                    "营收",
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "2024H1, 2024Q2",
+            "confidence": 0.85,
+            "reasoning": "昆仑万维加大 AI 研发投入及投资业务波动被明确指出为导致归母净利润下降的原因，且营收数据也表明昆仑万维在此期间的财务表现受到影响",
+            "source_paragraph": "事件：公司发布 24 年半年报，24H1 公司实现营收 25.02 亿元，同比$+3.16\\%$ ，归母净利润-3.89 亿元，同比- $-208.64\\%$ 。其中，24Q2 公司实现营收 12.94 亿元，同比 $+7.1\\%$ ，归母净利润-2.02 亿元，同比- $-238.0\\%$ ，利润端有所承压主要系公司加大 AI 研发投入及投资业务波动影响所致。",
+            "driver_category": "Revenue",
+            "subject": "昆仑万维加大 AI 研发投入及投资业务波动",
+            "object": "归母净利润下降"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "Opera"
+                ],
+                "指标": [
+                    "营收",
+                    "EBITDA",
+                    "ARPU"
+                ]
+            },
+            "timeframe": "24Q2",
+            "confidence": 0.85,
+            "reasoning": "高 ARPU 地区用户的持续增长是导致 Opera 营收增长的直接因素，且营收增长与 EBITDA 增长相关联",
+            "source_paragraph": "Q2 营收稳健增长，海外 Opera 业务表现较好。24Q2 公司实现营收 12.94亿元，同比 $+7.1\\%$ ，其中 24H1 游戏、社交网络业务实现营收 2.41、4.76亿元，同比- $18.37\\%$ 、 $-5.92\\%$ ；24H1 Opera 实现营收 2 亿美元，同比 $+17\\%$ ，经调整后 EBITDA 5152 万美元，同比 $+22\\%$ ，主要得益于高 ARPU 地区用户的持续增长，截止 24Q2 Opera 年化 ARPU 达 1.5 美元，同比增长$25\\%$ 。费用端，24H1 公司研发费用率为 $30.27\\%$ ，同比 $+15.80\\mathrm{pct}$ ，主要系公司继续坚定践行 All in AI 战略。",
+            "driver_category": "Revenue",
+            "subject": "高 ARPU 地区用户的持续增长",
+            "object": "Opera 实现营收 2 亿美元，同比 +17%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "AI 智能助手",
+                    "AI 社交产品 Linky"
+                ],
+                "指标": [
+                    "日活跃用户"
+                ]
+            },
+            "timeframe": "24Q2",
+            "confidence": 0.8,
+            "reasoning": "AI 应用加速落地是导致天工 AI 智能助手和 Linky 日活跃用户增长的原因，且提到的时间范围为24Q2",
+            "source_paragraph": "AI 应用加速落地，静待商业化成果花开。AI 应用方面，多款产品在全球范围内成功落地。截止 24Q2，公司天工 AI 智能助手日活跃用户突破100 万，AI 社交产品 Linky 日活跃用户已突破 50 万。AI 音乐推出天工音乐服务、AI 流媒体音乐平台 Melodio 和 AI 音乐创作平台 Mureka。AI 短剧已发布 AI 短剧平台 SkyReels。此外，《Club Koala》和《ProjectG7》等基于 AI 的 UGC 新游处于研发过程中。",
+            "driver_category": "Technology / Innovation",
+            "subject": "AI 应用加速落地",
+            "object": "昆仑万维天工 AI 智能助手日活跃用户突破100万，AI 社交产品 Linky 日活跃用户已突破50万"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "AI"
+                ],
+                "指标": [
+                    "归母净利润增速"
+                ]
+            },
+            "timeframe": "2024E-26E",
+            "confidence": 0.8,
+            "reasoning": "调整费用率及投资收益假设直接影响了归母净利润增速的预测，因此可以认为这是因果关系。",
+            "source_paragraph": "投资建议：基于公司 24 年半年报，我们调整了部分费用率及投资业务收益假设，调整后 2024E-26E 归母净利润增速分别为 $-88.\\,0\\%$ 、 $+199.\\,4\\%.$ 、$+48,\\,3\\%$ 。考虑到公司为国内 AI 行业第一梯队企业，公司或将凭借 AI 形成较强竞争优势，维持“买入-A“评级。",
+            "driver_category": "Revenue",
+            "subject": "调整部分费用率及投资业务收益假设",
+            "object": "2024E-26E 归母净利润增速变化"
+        }
+    }
+}

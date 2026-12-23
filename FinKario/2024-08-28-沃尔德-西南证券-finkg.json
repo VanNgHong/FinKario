@@ -1,0 +1,117 @@
+{
+    "key": "2024-08-28-沃尔德-西南证券",
+    "company": "沃尔德",
+    "attributes": [
+        {
+            "head_entity": "沃尔德",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688028.SH"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 主要行业",
+            "target_entity": [
+                "机械基件"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 投资评级",
+            "target_entity": [
+                "持有"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 当前股价",
+            "target_entity": [
+                "14.2元"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 市值",
+            "target_entity": [
+                "21.05亿元"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 风险评估",
+            "target_entity": [
+                "下游需求不及预期的风险",
+                "市场竞争加剧的风险",
+                "原材料价格波动的风险"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 主要产品",
+            "target_entity": [
+                "超硬刀具",
+                "硬质合金刀具",
+                "超硬材料"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 研报机构",
+            "target_entity": [
+                "西南证券"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "沃尔德",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "消费电子"
+                ],
+                "指标": [
+                    "业绩"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "下游消费电子景气度较高可能会推动相关沃尔德的业绩增长，但段落中未提及具体沃尔德，因此无法明确标注沃尔德实体",
+            "source_paragraph": "# 下游消费电子景气度较高，2024H1 业绩高增长",
+            "driver_category": "Demand",
+            "subject": "下游消费电子景气度较高",
+            "object": "业绩高增长"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "毛利率",
+                    "净利率",
+                    "期间费用率",
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "沃尔德产品结构的优化直接影响了毛利率的提升，虽然没有具体提到沃尔德名称，但因果关系依然成立。",
+            "source_paragraph": "公司产品结构持续优化，2024H1 毛利率大幅提升。2024H1 毛利率 $47.19\\%$ ，同比提升 4.33pp，净利率 $17.02\\%$ ，同比提升 1.61pp；2024Q2毛利率 $47.72\\%$ ，同比提升 $5.34\\mathsf{p p}$ ；净利润率 $18.01\\%$ ，同比下降 2.25pp。2024H1 期间费用率$28.55\\%$ ，同比下降 $2.14\\mathsf{p p}$ ，2024Q2期间费用率为 $27.76\\%$ ，同比增加 $0.44\\mathsf{p p}_{\\circ}$ 盈利预测与投资建议。预计公司 2024-2026年归母净利润分别为 1.3、1.6、1.9亿元，未来三年归母净利润复合增长率为 $26\\%$ ，维持“持有”评级。",
+            "driver_category": "Revenue",
+            "subject": "沃尔德产品结构持续优化",
+            "object": "毛利率大幅提升"
+        }
+    }
+}

@@ -1,0 +1,183 @@
+{
+    "key": "2024-09-04-三一重工-招银国际",
+    "company": "三一重工",
+    "attributes": [
+        {
+            "head_entity": "三一重工",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600031.SH"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 主要行业",
+            "target_entity": [
+                "工程机械"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 投资评级",
+            "target_entity": [
+                "持有"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 当前股价",
+            "target_entity": [
+                "16.35元"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 市值",
+            "target_entity": [
+                "136,790.1百万元"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 主要股东",
+            "target_entity": [
+                "SANY Group",
+                "Liang Wengen"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 风险评估",
+            "target_entity": [
+                "海外需求进一步放缓",
+                "中国需求进一步恶化"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 主要产品",
+            "target_entity": [
+                "挖掘机",
+                "混凝土机械",
+                "起重机",
+                "桩工机械",
+                "土方机械",
+                "其他机械"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": " 研报机构",
+            "target_entity": [
+                "招银国际"
+            ]
+        },
+        {
+            "head_entity": "三一重工",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "挖掘机"
+                ],
+                "指标": [
+                    "销售",
+                    "收益"
+                ]
+            },
+            "timeframe": "2H24E",
+            "confidence": 0.8,
+            "reasoning": "中国销售的稳定被认为是海外销售增长加速的背景因素，尽管整体收益预测低于市场共识，但SANY对海外市场的前景持乐观态度",
+            "source_paragraph": "During the post-results call, SANY Heavy (SANY) remained positive on the overseas outlook despite the recent weakness of excavators in Europe and the US. SANY expects the sales in the US to see potential stabilisation in 2025E, while the growth in emerging countries will continue to be strong. For 2H24E, SANY expects China’s sales to stabilize $(-12\\%$ in 1H24) while overseas sales growth will accelerate $(+4.8\\%$ in 1H24). Given that our 2024E-26E earnings forecasts (unchanged after 1H24 results) remain $13{-}29\\%$ below consensus even taking into consideration of growth acceleration in 2H, we maintain our HOLD rating with an unchanged TP of RMB14.8, based on 24x 2024E P/E.",
+            "driver_category": "Demand",
+            "subject": "中国销售预计稳定",
+            "object": "海外销售增长加速"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "挖掘机",
+                    "混凝土机械",
+                    "起重机"
+                ],
+                "指标": [
+                    "海外收入",
+                    "总收入",
+                    "毛利率"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.8,
+            "reasoning": "非洲收入的增长直接推动了海外收入的增长，尽管段落中没有提到具体三一重工，但因果关系围绕海外收入展开，且涉及的产品和指标与三一重工相关",
+            "source_paragraph": "Overseas revenue growth driven by Africa in 1H24. Overseas revenue in 1H24 $62\\%$ of total revenue) grew $4.8\\%$ YoY to RMB23.5bn. In terms of region, Africa surged $66\\%$ YoY to RMB2.3bn ( $10\\%$ of overseas revenue). Asia Pacific (ex-China) grew $3\\%$ YoY to RMB9.2bn $39\\%$ of overseas). Europe grew $1\\%$ YoY to RMB8.2bn $35\\%$ of overseas). America revenue dropped $4\\%$ YoY to RMB3.8bn ( $16\\%$ of overseas). In terms of products, overseas’ excavator / concrete machinery $/$ crane were $-7\\%/+10\\%/+20\\%$ . Overseas gross margin expanded 0.6ppt YoY to $31.6\\%$ .",
+            "driver_category": "Demand",
+            "subject": "Africa revenue growth",
+            "object": "Overseas revenue growth"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "挖掘机"
+                ],
+                "指标": [
+                    "市场份额",
+                    "增长"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.8,
+            "reasoning": "SANY增加生产能力是为了支持印度市场的增长预期，因此可以推断出因果关系。",
+            "source_paragraph": "Outlook for emerging markets: SANY expects Africa ( $+60\\%$ YoY in 1H24), Latin America $(+70\\%$ in 1H24) and the Middle East will see explosive growth potential across different products. India is expected to maintain $30\\%$ growth going forward and SANY will increase the production capacity there. For Indonesia (where SANY has $30\\%$ market share for excavators), sales were affected by the election but have been recovered recently.",
+            "driver_category": "Demand",
+            "subject": "SANY增加在印度的生产能力",
+            "object": "印度预计将保持30%的增长"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "起重机"
+                ],
+                "指标": [
+                    "销售"
+                ]
+            },
+            "timeframe": "2025E, 2H24E",
+            "confidence": 0.8,
+            "reasoning": "高库存是导致美国市场销售受到影响的原因，三一重工预计在2025年会有恢复，且在2024年下半年欧洲市场的起重机销售将有良好增长",
+            "source_paragraph": "Outlook for Europe and the US. Sales in the US market were affected by high inventories, and SANY expects a recovery in 2025E. For Europe, cranes will see decent growth in 2H24E.",
+            "driver_category": "Demand",
+            "subject": "高库存",
+            "object": "美国市场销售受到影响"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "小型挖掘机",
+                    "中型挖掘机",
+                    "大型挖掘机"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "小型挖掘机的增长趋势可能影响中型和大型挖掘机的市场表现，但没有明确的因果关系，且未涉及具体三一重工",
+            "source_paragraph": "Outlook for China. Small-size excavators have maintained an accelerated growth trend, while medium & large-size excavators are stabilizing. Concrete machinery and cranes remain on a downtrend.",
+            "driver_category": "Demand",
+            "subject": "小型挖掘机保持加速增长趋势",
+            "object": "中型和大型挖掘机稳定"
+        }
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "key": "2024-09-02-盾安环境-华安证券",
+    "company": "盾安环境",
+    "attributes": [
+        {
+            "head_entity": "盾安环境",
+            "relation": " 公司代码",
+            "target_entity": [
+                "002011.SZ"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 主要行业",
+            "target_entity": [
+                "家用电器"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 市值",
+            "target_entity": [
+                "112 亿元"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 风险评估",
+            "target_entity": [
+                "行业竞争加剧",
+                "原材料成本波动"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 主要产品",
+            "target_entity": [
+                "制冷配件",
+                "汽车热管理",
+                "制冷设备"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华安证券"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": " 当前股价",
+            "target_entity": [
+                "10.45元"
+            ]
+        },
+        {
+            "head_entity": "盾安环境",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "汽车热管理"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "虽然提到汽车热管理的高增长可能与收入增长相关，但段落中没有明确指出因果关系的结果，因此推理的信心较低。",
+            "source_paragraph": "# 收入分析：汽车热管理延续高增",
+            "driver_category": "Revenue",
+            "subject": "汽车热管理延续高增",
+            "object": "收入增长"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "制冷配件",
+                    "商用制冷零部件"
+                ],
+                "指标": [
+                    "预计收入",
+                    "同比增长"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "Q1 订单延迟确认和商用制冷零部件业务加速成长是导致预计 Q2 收入增长的原因，虽然没有明确提到盾安环境，但可以推测与制冷配件相关的盾安环境受此影响",
+            "source_paragraph": "制冷配件：我们预计 Q2 约 28 亿元， $\\mathsf{Y O Y}\\!+\\!21\\%$ 。系 Q1 订单延迟确认、商用制冷零部件业务加速成长等因素带动；",
+            "driver_category": "Demand",
+            "subject": "Q1 订单延迟确认、商用制冷零部件业务加速成长",
+            "object": "预计 Q2 约 28 亿元，Y O Y +21%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "汽车热管理"
+                ],
+                "指标": [
+                    "预计收入",
+                    "同比增长"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "核心客户加速放量是导致预计收入增长和同比增长的原因，虽然没有明确提到盾安环境，但汽车热管理作为产品与收入相关联",
+            "source_paragraph": "汽车热管理：我们预计 Q2 约 2 亿元， $\\mathsf{Y O Y}\\!+\\!116\\%$ 。核心客户加速放量、延续高增；",
+            "driver_category": "Revenue",
+            "subject": "核心客户加速放量",
+            "object": "预计 Q2 约 2 亿元，Y O Y +116%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "制冷设备"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "Q1收入下滑是导致Q2收入改善的背景因素，但段落中没有明确提到盾安环境，因此无法提取盾安环境相关的因果关系",
+            "source_paragraph": "制冷设备：我们预计 Q2 约 4 亿元， $\\mathsf{Y O Y}\\!+\\!10\\%$ 。我们判断较 Q1收入下滑有所改善。",
+            "driver_category": "Revenue",
+            "subject": "Q1收入下滑",
+            "object": "Q2收入改善"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "毛利率"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "虽然提到毛利率的变化与产品结构调整、海运费及原材料上涨有关，但没有具体盾安环境或产品的参与，因此无法确定明确的因果关系。",
+            "source_paragraph": "毛利率：Q2 为 $18.3\\%$ ，同/环比- $\\cdot0.7/+0.8\\ p c{\\mathrm{t}}$ ，预计受产品结构调整、海运费及原材料上涨等的影响；",
+            "driver_category": "Price & Mix",
+            "subject": "产品结构调整、海运费及原材料上涨",
+            "object": "毛利率变化"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [
+                    "商用空调零部件",
+                    "新能源汽车热管理业务"
+                ],
+                "指标": [
+                    "业绩增量"
+                ]
+            },
+            "timeframe": null,
+            "confidence": 0.8,
+            "reasoning": "收购上海大创是推动新能源汽车热管理业务扩张的原因，而这一扩张有望为盾安环境带来业绩增量，因此形成了因果关系。",
+            "source_paragraph": "公司为空调产业链核心零部件标的，商用空调零部件或持续受益国产替代；汽零增长逻辑持续验证，收购上海大创赋能新能源汽车热管理业务扩张，有望持续贡献业绩增量。",
+            "driver_category": "Strategic Action",
+            "subject": "收购上海大创",
+            "object": "新能源汽车热管理业务扩张"
+        },
+        "事件7": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入",
+                    "归母净利润",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "盾安环境收入的增长直接影响了归母净利润的增长，虽然没有具体提到盾安环境名称，但可以推测这是对某盾安环境的盈利预测。",
+            "source_paragraph": "盈利预测：我们预计 2024-2026 年公司收入 125.32/137.82/150.60亿元，同比 $+10.1\\%/+10.0\\%/+9.3\\%$ ，归母净利润 10.47/11.74/13.67亿元，同比 $+41.9\\%/+12.1\\%/+16.5\\%$ ；对应 PE 11/10/8X，维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "盾安环境收入增长",
+            "object": "归母净利润增长"
+        }
+    }
+}

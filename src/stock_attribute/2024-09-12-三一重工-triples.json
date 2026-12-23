@@ -1,0 +1,66 @@
+[
+    {
+        "head_entity": "三一重工",
+        "relation": " 公司代码: ",
+        "target_entity": [
+            "三一",
+            "柳工",
+            "中联",
+            "徐工",
+            "鼎力",
+            "杭叉"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 主要交易所: ",
+        "target_entity": [
+            "上海证券交易所"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 投资评级: ",
+        "target_entity": [
+            "买入"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 市值: ",
+        "target_entity": [
+            "600031.SH"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 主要股东: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 风险评估: ",
+        "target_entity": [
+            "国内行业需求",
+            "海外市场拓展",
+            "应收账款回收",
+            "行业竞争"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 主要产品: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "三一重工",
+        "relation": " 研报机构",
+        "target_entity": [
+            "华安证券研究所"
+        ]
+    }
+]

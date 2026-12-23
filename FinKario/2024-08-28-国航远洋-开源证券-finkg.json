@@ -1,0 +1,148 @@
+{
+    "key": "2024-08-28-国航远洋-开源证券",
+    "company": "国航远洋",
+    "attributes": [
+        {
+            "head_entity": "国航远洋",
+            "relation": " 公司代码",
+            "target_entity": [
+                "833171.BJ"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "北京证券交易所"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 主要行业",
+            "target_entity": [
+                "水运"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 投资评级",
+            "target_entity": [
+                "增持"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 当前股价",
+            "target_entity": [
+                "3.55元"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 市值",
+            "target_entity": [
+                "19.61 亿元"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 风险评估",
+            "target_entity": [
+                "行业周期性波动风险",
+                "燃油价格上涨风险",
+                "客户集中度较高的风险"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 主要产品",
+            "target_entity": [
+                "散货船"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": " 研报机构",
+            "target_entity": [
+                "开源证券"
+            ]
+        },
+        {
+            "head_entity": "国航远洋",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "国际收入",
+                    "净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.88,
+            "reasoning": "国际收入大幅增长是利润大幅上升的直接驱动因素，且毛利率提升也支撑该趋势",
+            "source_paragraph": "2024H1 国航远洋实现营业收入 4.61 亿元，同比增加2.51%；归属于上市公司股东的净利润为 6747 万元，同比增长 308.52%。...国际收入 3.54 亿元同比增长 64.94%，毛利率达到 31.21% 同比上涨 16.62pct。",
+            "driver_category": "Revenue",
+            "subject": "国际收入同比增长 64.94%",
+            "object": "2024H1 公司归母净利润同比增长 308.52%"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "7.6 万吨散货船"
+                ],
+                "指标": [
+                    "运力结构",
+                    "运营效益"
+                ]
+            },
+            "timeframe": "2024年5-6月",
+            "confidence": 0.87,
+            "reasoning": "新船交付直接提升运力质量与规模，有助于运营效益提升",
+            "source_paragraph": "2 艘 7.6 万吨散货船已经完成建造，2024 年 5 月13 日，“国远 701”轮在江苏南通举行交付暨首航仪式；6 月 21 日，“国远 702”轮举行交船仪式。同时国航远洋已审议并披露出售三艘老旧船的公告，优化运力结构。",
+            "driver_category": "Strategic Action",
+            "subject": "2 艘 7.6 万吨新船完成建造并交付使用",
+            "object": "公司运力结构持续优化"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "航运收入",
+                    "BDI指数"
+                ]
+            },
+            "timeframe": "2024H1 相较 2023H1",
+            "confidence": 0.86,
+            "reasoning": "BDI指数作为干散货市场关键指标，对公司运输费率和收入具有直接影响",
+            "source_paragraph": "2024 年报告期内 BDI 最小值 1308 点，最大值 2419 点；BDI 平均值 1835.86 点，相比 2023 年上半年的 1156.85 点增长 58.69%。",
+            "driver_category": "Macro & FX",
+            "subject": "BDI 平均值从去年同期 1156.85 点提升至 1835.86 点",
+            "object": "公司航运业务收入环境改善"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "甲醇燃料"
+                ],
+                "指标": [
+                    "燃油成本",
+                    "碳排放"
+                ]
+            },
+            "timeframe": "未来趋势",
+            "confidence": 0.85,
+            "reasoning": "行业背景逻辑明确，甲醇燃料符合环保和经济性双重诉求",
+            "source_paragraph": "甲醇燃料已经成为航运业脱碳的重要选择，通过使用甲醇燃料可以实现减排并降低燃油消耗成本，缩短投资回报周期。",
+            "driver_category": "Efficiency / Cost",
+            "subject": "使用甲醇燃料可实现减排并降低燃油成本",
+            "object": "甲醇成为航运业脱碳的重要方向"
+        }
+    }
+}

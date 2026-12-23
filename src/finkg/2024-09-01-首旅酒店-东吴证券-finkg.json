@@ -1,0 +1,186 @@
+{
+    "key": "2024-09-01-首旅酒店-东吴证券",
+    "company": "首旅酒店",
+    "attributes": [
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600258.SH"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 主要行业",
+            "target_entity": [
+                "酒店餐饮"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 市值",
+            "target_entity": [
+                "13,142.42 百万元"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 主要股东",
+            "target_entity": [
+                "首旅集团"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 风险评估",
+            "target_entity": [
+                "门店扩张不及预期",
+                "市场竞争加剧"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 主要产品",
+            "target_entity": [
+                "首旅如家酒店"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 研报机构",
+            "target_entity": [
+                "东吴证券"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": " 当前股价",
+            "target_entity": [
+                "11.77元"
+            ]
+        },
+        {
+            "head_entity": "首旅酒店",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "利润率",
+                    "RevPAR"
+                ]
+            },
+            "timeframe": "2024半年报",
+            "confidence": 0.7,
+            "reasoning": "虽然利润率显著提升与RevPAR的变化有一定关联，但段落中并未明确指出二者之间的直接因果关系，因此推理的信心较低。",
+            "source_paragraph": "# 2024 半年报点评：利润率显著提升，RevPAR同比- $\\mathbf{\\delta}^{6\\%}$",
+            "driver_category": "Revenue",
+            "subject": "利润率显著提升",
+            "object": "RevPAR同比-6%"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营收",
+                    "归母净利润",
+                    "扣非归母净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "营收的增长直接影响了归母净利润的增长，因此可以推断出二者之间存在因果关系。",
+            "source_paragraph": "事件：2024 年 8 月 30 日，首旅酒店发布 2024 半年报，2024H1 公司实现营收 37.3 亿元，同比 $+3\\%$ ；归母净利润 3.6 亿元，同比 $+27\\%$ ；扣非归母净利润 3.2 亿元，同比 $+39\\%$ 。",
+            "driver_category": "Revenue",
+            "subject": "2024H1 首旅酒店实现营收 37.3 亿元",
+            "object": "归母净利润 3.6 亿元，同比 +27%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "酒店业务"
+                ],
+                "指标": [
+                    "归母净利润",
+                    "利润率"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "酒店业务利润率的提升直接影响了归母净利润的增长，尽管段落中没有明确提到首旅酒店名称，但因果关系依然存在于酒店业务的表现与利润之间。",
+            "source_paragraph": "Q2 利润端符合预期，酒店业务利润率显著提升：单 Q2 营收为 18.9 亿，yoy-3%，归母净利润为 2.4 亿，yoy+19%，当期 RevPar 同比下滑 6%，直接影响直营业务收入。Q2 毛利率为 48.4%，yoy-2.2pct；销售费用率6.0%，yoy-0.9pct；管理费用率 10.5%，yoy-1.0pct；财务费用率 4.7%，yoy-0.5pct；扣非归母净利率 12.0%，同比+2.5pct。H1 实现利润总额 4.8亿元，其中酒店业务为 3.3 亿元，yoy+41%；景区运营利润总额 1.5 亿元，yoy-2%，酒店业务运营利润率显著提升。",
+            "driver_category": "Revenue",
+            "subject": "酒店业务利润率显著提升",
+            "object": "归母净利润为 2.4 亿，yoy+19%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "RevPAR"
+                ],
+                "指标": [
+                    "入住率"
+                ]
+            },
+            "timeframe": "2024Q2",
+            "confidence": 0.8,
+            "reasoning": "首旅如家酒店的平均 RevPAR 下降可能导致了入住率的下降，因此可以推测出二者之间存在因果关系。",
+            "source_paragraph": "Q2 平均 RevPAR 同比-6%：2024Q2 首旅如家酒店平均 RevPAR 为 152元，yoy-6%，其中入住率为 65.9%，yoy-1.6pct，ADR 为 231 元，yoy-3.8%。不含轻管理酒店的全部酒店 RevPAR 为 172 元，同比-5.1%；成熟店同店 RevPAR 为 157 元，yoy-7.7%。",
+            "driver_category": "Revenue",
+            "subject": "首旅如家酒店平均 RevPAR 为 152元，yoy-6%",
+            "object": "入住率为 65.9%，yoy-1.6pct"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "酒店"
+                ],
+                "指标": [
+                    "RevPAR"
+                ]
+            },
+            "timeframe": "2024Q2",
+            "confidence": 0.8,
+            "reasoning": "新开店中标准店占比的提升被认为有助于首旅酒店平均RevPAR的稳定，因此可以推断出因果关系。",
+            "source_paragraph": "Q2 净开店同增 13%至 180 家，新开店中标准店占比提升至 47%：截至2024Q2 末，公司酒店数总计 6475 家，yoy+5%；房量达 49 万间，yoy+2%。Q2 新开 361 家，净开 180 家，上半年共新开 567 家门店，全年 1200-1400 目标稳步推进。Q2 新开店中标准店，即经济型+中高端酒店数占比为 47%，较去年同期的 30%有显著提升，结构的优化有助于公司平均RevPAR 的稳定。",
+            "driver_category": "Demand",
+            "subject": "新开店中标准店占比提升至 47%",
+            "object": "首旅酒店平均RevPAR 的稳定"
+        },
+        "事件6": {
+            "entities": {
+                "指标": [
+                    "归母净利润",
+                    "PE估值"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "RevPAR的下滑直接影响了首旅酒店的盈利预期，因此导致了对未来几年的归母净利润的下调。",
+            "source_paragraph": "盈利预测与投资评级：首旅酒店作为中国第三大酒店连锁集团，背靠首旅集团协同整合资源，2024 公司优化经营管理，开店同比提速。基于RevPAR 同比下滑，下调首旅酒店盈利预期，2024-2026 年归母净利润分别为 8.5/9.1/9.7 亿元（前值为 9.10/9.84/10.63 亿元），对应 2024-2026 年PE 估值为 16/14/14 倍，维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "RevPAR同比下滑",
+            "object": "下调首旅酒店盈利预期"
+        }
+    }
+}

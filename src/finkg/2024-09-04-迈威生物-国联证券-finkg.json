@@ -1,0 +1,192 @@
+{
+    "key": "2024-09-04-迈威生物-国联证券",
+    "company": "迈威生物",
+    "attributes": [
+        {
+            "head_entity": "迈威生物",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688062.SH"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 主要行业",
+            "target_entity": [
+                "生物制药"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 当前股价",
+            "target_entity": [
+                "23.1元"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 市值",
+            "target_entity": [
+                "4530.53 百万元"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 风险评估",
+            "target_entity": [
+                "药物研发不及预期",
+                "行业竞争加剧",
+                "药物销售不及预期"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 主要产品",
+            "target_entity": [
+                "9MW2821",
+                "迈利舒",
+                "迈卫健",
+                "8MW0511"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": " 研报机构",
+            "target_entity": [
+                "国联证券"
+            ]
+        },
+        {
+            "head_entity": "迈威生物",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "ADC"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "ADC的研发进展被认为是销售增长的原因，但没有具体迈威生物或指标的提及，因此信心较低",
+            "source_paragraph": "# ADC 研发稳步推进，销售持续放量",
+            "driver_category": "Technology / Innovation",
+            "subject": "ADC 研发稳步推进",
+            "object": "销售持续放量"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "ADC"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.8,
+            "reasoning": "ADC研发的稳步推进可能导致销售的持续增长，因此可以推测出因果关系。虽然没有明确的时间范围，但研发和销售的关系是合理的。",
+            "source_paragraph": "# 迈威生物(688062)ADC 研发稳步推进，销售持续放量",
+            "driver_category": "Demand",
+            "subject": "ADC研发稳步推进",
+            "object": "销售持续放量"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "9MW2821"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "研发稳步推进是开设多项三期临床的前提条件，但段落中没有提到具体迈威生物，因此无法提取迈威生物相关信息",
+            "source_paragraph": "# 9MW2821 研发稳步推进，开设多项三期临床",
+            "driver_category": "Technology / Innovation",
+            "subject": "研发稳步推进",
+            "object": "开设多项三期临床"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "Nectin-4 ADC 9MW2821"
+                ],
+                "指标": []
+            },
+            "timeframe": "2024年 4 月至 2024 年 7 月",
+            "confidence": 0.8,
+            "reasoning": "Nectin-4 ADC 9MW2821 获得 FDA 监管机构的多项认定是其获得孤儿药资格和快速通道认定的原因，虽然没有涉及具体迈威生物，但产品的多项认定与其后续的临床试验相关联",
+            "source_paragraph": "Nectin-4 ADC 9MW2821 获得 FDA 监管机构多项认定，已开设三项三期临床。2024年 4 月，9MW2821 获 FDA 授予“孤儿药资格认定”，用于治疗食管癌；2024 年 5 月9MW2821 获 FDA 快速通道认定，用于治疗含铂化疗失败后复发或转移性宫颈癌；2024 年 7 月，9MW2821 获 FDA 快速通道认定，用于治疗 Nectin-4 阳性三阴性乳腺癌。目前 9MW2821 已开设三项三期临床：1）单药治疗复发或转移性宫颈癌；2）联合特瑞普利单抗治疗尿路上皮癌；3）单药治疗尿路上皮癌。",
+            "driver_category": "Technology / Innovation",
+            "subject": "Nectin-4 ADC 9MW2821 获得 FDA 监管机构多项认定",
+            "object": "9MW2821 获 FDA 授予“孤儿药资格认定”及快速通道认定"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "G-CSF"
+                ],
+                "指标": []
+            },
+            "timeframe": "2025年",
+            "confidence": 0.7,
+            "reasoning": "销售持续放量可能是G-CSF获批上市的一个积极因素，但没有明确的迈威生物实体参与，因此信心较低",
+            "source_paragraph": "# 销售持续放量，G-CSF 有望 2025 年获批上市",
+            "driver_category": "Demand",
+            "subject": "销售持续放量",
+            "object": "G-CSF 有望 2025 年获批上市"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [
+                    "药品"
+                ],
+                "指标": [
+                    "药品销售收入"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "药品销售收入的增长直接推动了迈利舒的新增发货和新增准入医院的数量，表明销售增长与发货和准入医院数量之间存在因果关系。",
+            "source_paragraph": "$2024{\\sf H}1$ ，药品销售收入 6566.5 万元，同比增长 $371.85\\%$ ；报告期内，迈利舒新增发货 11.7 万支，新增准入医院 487 家，已累计完成发货 20.1 万支；共计完成 30省招标挂网，各省已完成医保对接；累计准入医院 1,092 家，覆盖药店 2,382 家；迈卫健已累计完成发货 9940 支，共计完成 20 省招标挂网，19 省完成省级医保对接；累计准入医院 14 家，覆盖药店 522 家。8MW0511（长效 G-CSF）处于 NDA 阶段，目前处于审评审批中，有望于 2025 年获批上市贡献新的销售增量。",
+            "driver_category": "Demand",
+            "subject": "药品销售收入增长",
+            "object": "迈利舒新增发货和新增准入医院"
+        },
+        "事件7": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营业收入",
+                    "净利润",
+                    "EPS"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "营业收入的增长通常会对迈威生物的净利润产生积极影响，尽管在此段落中没有明确提到具体迈威生物或产品，但营业收入和净利润的关系是常见的因果关系。",
+            "source_paragraph": "我们预计公司 2024-2026 年营业收入分别为 7.14/17.04/29.67 亿元，同比增速分别 $458.\\,42\\%/138.\\,64\\%/74.\\,14\\%$ ，净利润分别为 $-10.\\,25/{-8.}\\,88/{-5.}\\,39$ 亿元，同比增速分别 $2.\\,70\\%/13.\\,38\\%/39.\\,33\\%$ ，EPS 分别为 $-2.\\,57/-2.\\,22/-1.\\,35$ 元/股。维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "营业收入增长",
+            "object": "净利润改善"
+        }
+    }
+}

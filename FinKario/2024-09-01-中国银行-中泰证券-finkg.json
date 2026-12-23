@@ -1,0 +1,111 @@
+{
+    "key": "2024-09-01-中国银行-中泰证券",
+    "company": "中国银行",
+    "attributes": [
+        {
+            "head_entity": "中国银行",
+            "relation": " 公司代码",
+            "target_entity": [
+                "601988.SH"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 主要行业",
+            "target_entity": [
+                "银行"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 投资评级",
+            "target_entity": [
+                "增持"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 市值",
+            "target_entity": [
+                "1,445,444百万元"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 主要股东",
+            "target_entity": [
+                "香港中央结算有限公司",
+                "上证 50 交易型开放式指数证券投资基金",
+                "华泰柏瑞沪深 300 交易型开放式指数证券投资基金",
+                "易方达沪深 300 交易型开放式指数发起式证券投资基金"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 风险评估",
+            "target_entity": [
+                "经济下滑超预期",
+                "公司经营不及预期"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 主要产品",
+            "target_entity": [
+                "信贷",
+                "债券投资",
+                "存款"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 研报机构",
+            "target_entity": [
+                "中泰证券"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": " 当前股价",
+            "target_entity": [
+                "4.79元"
+            ]
+        },
+        {
+            "head_entity": "中国银行",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "股价",
+                    "PB",
+                    "PE",
+                    "资产质量",
+                    "股息率",
+                    "ROE"
+                ]
+            },
+            "timeframe": "2024E, 2025E",
+            "confidence": 0.7,
+            "reasoning": "虽然段落中提到的因素（估值安全边际高、高股息率等）可能影响投资建议，但没有明确的中国银行或产品实体，因此无法提取出具体的因果关系。",
+            "source_paragraph": "投资建议：公 司 当 前 股 价 对 应 2024E 、 2025E PB 0.61 X/0.57X ； PE$6.46\\!\\times\\!/6.38\\!\\times$ 。公司总体经营稳健，资产质量表现平稳。公司估值安全边际高，高股息率低估值高 ROE，建议保持关注.",
+            "driver_category": "Revenue",
+            "subject": "中国银行估值安全边际高，高股息率低估值高 ROE",
+            "object": "建议保持关注"
+        }
+    }
+}

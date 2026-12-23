@@ -1,0 +1,190 @@
+{
+    "key": "2024-09-04-联影医疗-招银国际",
+    "company": "联影医疗",
+    "attributes": [
+        {
+            "head_entity": "联影医疗",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688271.SH"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 主要行业",
+            "target_entity": [
+                "医疗保健"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买进"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 市值",
+            "target_entity": [
+                "79,938.2 百万元"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 目标股价",
+            "target_entity": [
+                "125.83元"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 主要股东",
+            "target_entity": [
+                "联影医疗技术集团有限公司",
+                "上海联和投资有限公司"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 主要产品",
+            "target_entity": [
+                "CT系统",
+                "MRI系统",
+                "5.0T MRI系统",
+                "RT系统"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 研报机构",
+            "target_entity": [
+                "招银国际"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": " 当前股价",
+            "target_entity": [
+                "102.95元"
+            ]
+        },
+        {
+            "head_entity": "联影医疗",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "1H24",
+            "confidence": 0.7,
+            "reasoning": "虽然段落提到市场逆风对表现的影响，但没有具体涉及联影医疗、产品或指标，因此无法提取相关实体。",
+            "source_paragraph": "# Resilient 1H24 performance amid market headwinds",
+            "driver_category": "Revenue",
+            "subject": "市场逆风",
+            "object": "Resilient 1H24表现"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "中高端产品"
+                ],
+                "指标": [
+                    "收入",
+                    "净利润",
+                    "毛利率",
+                    "现金分红"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.85,
+            "reasoning": "尽管面临挑战的国内市场环境，United Imaging 仍然能够交付韧性表现，说明其海外业务和维护服务的快速增长是其成功的关键因素",
+            "source_paragraph": "United Imaging reported 1H24 revenue of RMB5,333mn, up by $1.2\\%$ YoY. Attributable net profit increased by $1.3\\%$ YoY to RMB950mn. Despite facing a challenging domestic market environment characterized by stringent industry regulations and delays in equipment renewal projects, United Imaging delivered resilient performance thanks to the rapid growth of overseas business and maintenance services. The rising revenue contribution from mid-to-high-end products and services drove the company's gross margin up by 1.7ppts YoY to $50.4\\%$ in 1H24. Additionally, United Imaging announced an interim dividend plan, committed to distributing a total cash dividend of approximately RMB98.2mn, which represents a more than $10\\%$ payout ratio.",
+            "driver_category": "Revenue",
+            "subject": "国内市场环境严峻，行业监管严格和设备更新项目延迟",
+            "object": "United Imaging 交付了韧性表现"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "医疗设备",
+                    "CT系统",
+                    "MRI系统",
+                    "RT系统"
+                ],
+                "指标": [
+                    "设备收入",
+                    "市场份额"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.85,
+            "reasoning": "延迟的采购活动是导致United Imaging设备收入下降的主要原因，同时提到的市场份额的增长与产品创新和新产品商业化相关，表明联影医疗在市场上仍然具有竞争力。",
+            "source_paragraph": "Market share expanded in domestic medical equipment market. In 1H24, United Imaging’s equipment revenue decreased by $1.8\\%$ YoY to RMB4,540mn, primarily due to the delays in procurement activities. However, leveraging its product innovation and new product commercialization, the company’s high-end and ultra-high-end products gained market share. For instance, the market share of mid-to-high-end and ultra-high-end CT system increased by 11ppts YoY and 8ppts YoY, respectively. Its $3.07$ MRI systems also gained 1.3ppts in market share of $3.07$ MRI market. The company continues to hold a significant lead in ultra-high-filed MRI market with its 5.0T MRI system and saw a 5.3ppts YoY increase in market share of RT systems.",
+            "driver_category": "Demand",
+            "subject": "延迟的采购活动",
+            "object": "United Imaging的设备收入同比下降1.8%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.8,
+            "reasoning": "国际业务的强劲增长直接导致了联影医疗海外业务收入的显著增长，且提到的具体数据支持了这一因果关系",
+            "source_paragraph": "International operations sustained strong growth momentum. In 1H24, the company's overseas business achieved revenue of RMB933mn, up $29.9\\%$ YoY, accounting for $17.5\\%$ ( $_{+3.9}$ ppts) of total revenue. The company delivered robust performance in Asia-Pacific, North America, and emerging markets, where revenues grew over $40\\%$ YoY, $26\\%$ YoY, and $132\\%$ YoY, respectively. Despite a $30\\%$ decrease in revenue from Europe due to seasonal fluctuations, efforts aimed at localizing operations in key European markets such as France, Italy, Germany, and Spain are anticipated to drive recovery in 2H24.",
+            "driver_category": "Demand",
+            "subject": "国际业务持续强劲增长势头",
+            "object": "联影医疗海外业务实现收入933百万人民币，同比增长29.9%"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "服务"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.85,
+            "reasoning": "全球安装基数的增长是导致服务收入快速增长的原因，段落中提到的服务收入的同比增长和未来预期都与此相关",
+            "source_paragraph": "Growing contribution from services. In 1H24, revenue from maintenance services increased by $23.8\\%$ YoY to RMB617mn, accounting for $1\\,1.6\\%$ $(+2.1$ ppts YoY) of the total revenue. Currently, United Imaging’s global installed base has exceeded 20,000 units. With a growing installed base, we expect the services revenue will continue to increase rapidly.",
+            "driver_category": "Revenue",
+            "subject": "全球安装基数增长",
+            "object": "服务收入将继续快速增长"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "目标价格"
+                ]
+            },
+            "timeframe": "4Q24",
+            "confidence": 0.7,
+            "reasoning": "医院采购的恢复可能会影响目标价格的调整，但段落中没有明确提到具体联影医疗或产品，因此实体部分为空。",
+            "source_paragraph": "Maintain BUY. We expect hospital procurement to gradually recover from 4Q24. Based on a 9-year DCF model, we adjust the target price to RMB 125.83 (WACC: $8.8\\%$ , perpetual growth rate: $3.0\\%$ ).",
+            "driver_category": "Price & Mix",
+            "subject": "医院采购逐渐恢复",
+            "object": "目标价格调整至人民币125.83"
+        }
+    }
+}

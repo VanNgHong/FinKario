@@ -1,0 +1,167 @@
+{
+    "key": "2024-09-04-闻泰科技-招银国际",
+    "company": "闻泰科技",
+    "attributes": [
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600745.SH"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 主要行业",
+            "target_entity": [
+                "半导体"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 当前股价",
+            "target_entity": [
+                "25.58元"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 市值",
+            "target_entity": [
+                "32,437.1百万元"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 目标股价",
+            "target_entity": [
+                "48元"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 主要股东",
+            "target_entity": [
+                "WENTIANXIATECHGRP",
+                "WUXIGUOLIANINTECIRINV"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 风险评估",
+            "target_entity": [
+                "GPM挑战",
+                "消费降级压力",
+                "汽车市场库存消化",
+                "低利润订单",
+                "材料/人力成本上升"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 主要产品",
+            "target_entity": [
+                "ODM",
+                "半导体"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": " 研报机构",
+            "target_entity": [
+                "招银国际"
+            ]
+        },
+        {
+            "head_entity": "闻泰科技",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "ODM"
+                ],
+                "指标": [
+                    "销售"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.8,
+            "reasoning": "强劲的ODM销售是Wingtech销售增长的主要驱动因素，尽管半导体销售疲软，但整体销售仍然实现了增长",
+            "source_paragraph": "Wingtech 1H24 sales were up $15\\%$ YoY to RMB33.6bn, driven by strong ODM sales (up $27\\%$ YoY), partially offset by weaker semiconductor sales (down $8\\%$ YoY). NP declined $89\\%$ YoY to RMB140mn, as GPM deteriorated to $9.5\\%$ in 1H24 (vs. $17.6\\%/14.7\\%$ in 1H23/2H23). Semi. GPM showed signs of recovery (up 7.7ppt in 2Q). We expect ODM GPM to improve in 2H24 to $5.0\\%$ from $2.5\\%$ in 1H24. We think 1H24 should likely be the bottom. Maintain BUY, with a  new TP of RMB48.",
+            "driver_category": "Revenue",
+            "subject": "强劲的ODM销售",
+            "object": "Wingtech 1H24销售同比增长15%"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "半导体"
+                ],
+                "指标": [
+                    "销售",
+                    "GPM"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.8,
+            "reasoning": "软需求导致汽车半导体市场的库存调整是影响半导体销售增长的主要原因，尽管销售在1Q下降，但在2Q有所回升",
+            "source_paragraph": "Semi. business showed signs of recovery with $\\mathfrak{e}\\%$ QoQ revenue growth and 7.7ppt increase in GPM in 2Q. Semi. sales dropped to RMB3.4bn in 1Q $(-10\\%\\ \\Upsilon_{0}\\Upsilon/-5\\%\\ \\mathrm{Q}0\\Omega)$ but managed to grew $6\\%$ QoQ to RMB 3.6bn in 2Q. The weakness was mainly due to a soft demand for auto semi ( $63\\%$ of 1H24 segment rev.), as the sector was experiencing inventory correction. GPM dipped to $31.0\\%$ in 1Q (-2.8ppt/10.7ppt vs. 4Q23/1Q23) but rebounded to $38.7\\%$ in 2Q. We expect GPM to maintain at 2Q level in 2H, considering mixed impacts of 1) ongoing inventory digestion in auto market, 2) an improving utilization rate, 3) a favorable product mix and 4) cost optimization. We project segment sales to grow $12\\%$ YoY and GPM to increase to $40\\%$ in 2025 on lower channel inventory and better demand.",
+            "driver_category": "Demand",
+            "subject": "软需求导致汽车半导体市场经历库存调整",
+            "object": "半导体销售在2Q增长6%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "GPM",
+                    "净损失"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.85,
+            "reasoning": "低利润订单和上升的材料/人力成本直接导致了GPM的恶化，因此可以认为这是因果关系。",
+            "source_paragraph": "ODM business grew on new orders from overseas clients; mobilerelated ASP slid, reflecting a challenging market with consumption downgrade trend and intensified competition. ODM revenue grew $21\\%$ YoY to RMB12.4bn in 1Q and another $10\\%$ QoQ to RMB13.7bn in 2Q. However, GPM deteriorated to $3\\%/2\\%$ in $1\\,\\Omega/2\\Omega$ (vs. $9\\%$ for 1H23), due to low-margin orders and rising material/headcount costs. ODM segment posted a net loss of RMB350mn in 1H24. Mgmt. expects NP to breakeven in 3Q and turn positive in 4Q. We project ODM segment sales to grow $12\\%$ YoY in 2025 on better consumer sentiment and GPM to increase to $6.3\\%$ (still lower than previous $8\\%{-}10\\%$ range), reflecting effective cost control against the backdrop of ongoing consumption downgrade pressure.",
+            "driver_category": "Demand",
+            "subject": "低利润订单和上升的材料/人力成本",
+            "object": "GPM恶化至3%/2%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "power semi"
+                ],
+                "指标": [
+                    "销售",
+                    "净利润"
+                ]
+            },
+            "timeframe": "2024/25E",
+            "confidence": 0.8,
+            "reasoning": "GPM challenges directly lead to the lowering of earnings estimates for Wingtech, indicating a causal relationship between the two.",
+            "source_paragraph": "Maintain BUY, as the worst is behind. We have lowered our earnings estimates by $73\\%/42\\%$ for 2024/25E, given the GPM challenges. We estimate Wingtech’s sales to grow low-teens HoH/YoY in 2H24/2025, with gradual margin recovery (up 2.8ppt in 2H vs. 1H, up 2.2ppt in 2025). Our TP is trimmed to RMB48, based on 23.5x 2025E P/E, close to 1SD below 1-yr hist. avg., reflecting persist challenges from ongoing inventory correction of power semi in auto market and consumption downgrade pressure on ODM GPM.",
+            "driver_category": "Revenue",
+            "subject": "GPM challenges",
+            "object": "lowered earnings estimates by $73%/42% for 2024/25E"
+        }
+    }
+}

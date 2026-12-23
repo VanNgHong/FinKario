@@ -1,0 +1,144 @@
+{
+    "key": "2024-08-31-视觉中国-华金证券",
+    "company": "视觉中国",
+    "attributes": [
+        {
+            "head_entity": "视觉中国",
+            "relation": " 公司代码",
+            "target_entity": [
+                "000681.SZ"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 主要行业",
+            "target_entity": [
+                "互联网"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 投资评级",
+            "target_entity": [
+                "增持-A"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 市值",
+            "target_entity": [
+                "7,776.41 百万元"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 目标股价",
+            "target_entity": [
+                "11.10 元"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 风险评估",
+            "target_entity": [
+                "相关技术发展不及预期",
+                "版权相关政策不确定性",
+                "股权投资子公司业绩承诺的风险",
+                "市场竞争加剧相关风险"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 主要产品",
+            "target_entity": [
+                "图片",
+                "视频",
+                "音频内容",
+                "3D 内容"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华金证券"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": " 当前股价",
+            "target_entity": [
+                "11.1元"
+            ]
+        },
+        {
+            "head_entity": "视觉中国",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营业收入",
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "2024上半年",
+            "confidence": 0.8,
+            "reasoning": "归母净利润的下降是由于去年同期的收购导致的投资收益增加，虽然营业收入增长，但净利润下降的原因与收购相关，因此可以认为存在因果关系。",
+            "source_paragraph": "事件：2024 上半年公司营业收入 3.99 亿元，同比增长 $7.56\\%$ ；归母净利润 0.51亿元，同比下降 $44.04\\%$ ，主要因去年同期收购光厂创意导致对比期增加投资收益。",
+            "driver_category": "Revenue",
+            "subject": "去年同期收购光厂创意导致对比期增加投资收益",
+            "object": "归母净利润同比下降44.04%"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "AI 应用",
+                    "智能排版",
+                    "智能配图",
+                    "AiPPT"
+                ],
+                "指标": [
+                    "用户月访问量"
+                ]
+            },
+            "timeframe": null,
+            "confidence": 0.8,
+            "reasoning": "完善智能排版和智能配图等 AI 能力是为了提升 C 端用户的内容创作体验，虽然没有明确的时间范围，但因果关系在于能力的提升直接影响用户体验。",
+            "source_paragraph": "$\\spadesuit$ 探索各类 AI 应用场景，完善内容生态。公司战投企业爱设计&AIPPT，完善智能排版、智能配图等 AI 能力，为 C 端用户提供高质量内容创作体验。Aippt.cn 在 AiPPT领域，用户月访问量国内排名第一。AiPPT.cn-API 已经与联想、智谱、百度、Kimi等数百家客户输出 API 能力并达成生态合作。",
+            "driver_category": "Technology / Innovation",
+            "subject": "完善智能排版、智能配图等 AI 能力",
+            "object": "为 C 端用户提供高质量内容创作体验"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母净利润",
+                    "EPS",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "下调盈利预测直接影响了对未来归母净利润的预期，因此形成了因果关系。虽然段落中没有具体视觉中国名称，但提到的'视觉中国'可以视为一个实体。",
+            "source_paragraph": "$\\spadesuit$ 投资建议：公司拥有多品类全球化的内容生态以及丰富优质版权内容。基于优质版权内容数据集，探索 AI 相关创新业务场景与商业模式。考虑到 AI 落地的市场需求较年初依然处于发展阶段，公司相关业务仍处于拓展期，下调盈利预测，预计公司2024-2026 年归母净利润为 $1.46/1.85/2.20$ 亿元；EPS 为 $0.21/0.26/0.31$ 元；PE为 52.1/41.1/34.5；维持“增持-A”建议。",
+            "driver_category": "Revenue",
+            "subject": "下调盈利预测",
+            "object": "预计视觉中国2024-2026年归母净利润为 $1.46/1.85/2.20$ 亿元"
+        }
+    }
+}

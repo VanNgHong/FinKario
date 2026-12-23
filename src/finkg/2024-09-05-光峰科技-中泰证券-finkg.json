@@ -1,0 +1,205 @@
+{
+    "key": "2024-09-05-光峰科技-中泰证券",
+    "company": "光峰科技",
+    "attributes": [
+        {
+            "head_entity": "光峰科技",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688007.SH"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要行业",
+            "target_entity": [
+                "元器件"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 市值",
+            "target_entity": [
+                "69亿元"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 风险评估",
+            "target_entity": [
+                "GDC"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要产品",
+            "target_entity": [
+                "车载业务",
+                "C 端业务",
+                "影院",
+                "专显"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 研报机构",
+            "target_entity": [
+                "中泰证券"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 当前股价",
+            "target_entity": [
+                "13.71元"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母利润",
+                    "扣非"
+                ]
+            },
+            "timeframe": "H1",
+            "confidence": 0.8,
+            "reasoning": "子光峰科技 GDC 的影响被提及为导致光峰科技利润下滑的原因，且提到若剔除该影响，光峰科技的利润基本符合预期，表明GDC的亏损对整体利润有直接影响。",
+            "source_paragraph": "公司利润下滑存在子公司 GDC（此前已公告计划剥离）相关影响。若剔除 GDC 仲裁及亏损影响，公司 H1 归母利润 0.7 亿，扣非 0.36 亿，基本符合预期。",
+            "driver_category": "Revenue",
+            "subject": "子光峰科技 GDC 相关影响",
+            "object": "光峰科技利润下滑"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.8,
+            "reasoning": "光峰科技发布新一期回购的行为通常是为了增强投资者信心，因此可以推断出因果关系。虽然没有具体光峰科技名称，但可以认为这是指某个光峰科技。",
+            "source_paragraph": "此外为增强投资者信 $\\rightsquigarrow$ ，公司发布新一期 0.2-0.3 亿元回购（约占总股本 $0.\\,2\\%{-0.2}$ 9%），并拟注销此前回购账户中的 0.06 亿股（占总股本 $1.26\\%$ ）。",
+            "driver_category": "Strategic Action",
+            "subject": "光峰科技发布新一期回购",
+            "object": "增强投资者信心"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "车载业务"
+                ],
+                "指标": [
+                    "收入",
+                    "表观利润"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "车载业务的增长直接导致了对C端收入下滑的弥补，表明了因果关系的存在。虽然提到GDC拖累，但未形成直接因果关系，因此不纳入分析。",
+            "source_paragraph": "公司 Q2 收入正增长，主要贡献来自核 $\\rightsquigarrow$ 成长主线车载业务 Q2 已有大幅拉升，有效弥补 C 端下滑带来的收入缺口；但 GDC 拖累导致表观利润弱于真实经营质量。",
+            "driver_category": "Revenue",
+            "subject": "车载业务 Q2 已有大幅拉升",
+            "object": "有效弥补 C 端下滑带来的收入缺口"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "问界 M9",
+                    "车载"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "24Q2",
+            "confidence": 0.85,
+            "reasoning": "问界 M9 订单的密集量产交付直接推动了光峰科技 Q2 车载收入的提升，表明二者之间存在因果关系",
+            "source_paragraph": "$\\circled{1}$ 车载 24Q2 收入约 2 亿，相较去年同期为纯增量业务，占比 Q2 收入达到约 $30\\%$ 水平，已成为后续增长主要支柱。随问界 M9 订单进入密集量产交付期，公司 Q2 车载收入环比 Q1 已有大幅提升，且 24 年 8 月公司另一定点车型享界 S9 进入交付期，后续增量持续可期；盈利端上，车载业务已经逐步度过前期培育期，全年我们展望车载业务有望正向贡献盈利。",
+            "driver_category": "Revenue",
+            "subject": "问界 M9 订单进入密集量产交付期",
+            "object": "光峰科技 Q2 车载收入环比 Q1 已有大幅提升"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "H1",
+            "confidence": 0.8,
+            "reasoning": "C 端下游景气受损是导致光峰科技持续推进降本增效的原因，同时提到H1对归母净利润的影响缩窄，表明了因果关系的存在。",
+            "source_paragraph": "$\\circledcirc$ 其余主业：C 端影响逐步可控，B 端业务基本平稳。C 端下游景气受损下，公司持续推进降本增效，C 端主体峰米科技持续减亏，H1 对归母净利润影响已经缩窄至千万级别。B 端业务中影院仍维持现金牛定位，专显等亦稳健增长，但光机等核心器件预计仍受下游景气波动有一定影响。",
+            "driver_category": "Efficiency / Cost",
+            "subject": "C 端下游景气受损",
+            "object": "光峰科技持续推进降本增效"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "GDC 计划剥离资产的目的是为了控制和减少长期发展不确定性，虽然没有明确提到光峰科技名称和具体产品，但因果关系是清晰的。",
+            "source_paragraph": "$\\circled{3}$ GDC 影响：Q2 体现较为明显，期待年内调整完毕。GDC 为公司 4 月公告的计划剥离资产，剥离目的为控制减少长期发展不确定性。24H1GDC 确认 0.18 亿诉讼费用，以及相关资产重分类等带来非经常性损益约 0.37 亿。我们预计重分类相关费用在Q2 集中体现，后续影响缩窄；但诉讼及 GDC 自身亏损等可能仍有持续性影响。期待公司年内将相关事宜调整完成，减轻经营包袱。",
+            "driver_category": "Event / Extraordinary",
+            "subject": "GDC 计划剥离资产",
+            "object": "控制减少长期发展不确定性"
+        },
+        "事件7": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "盈利",
+                    "表观业绩"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "GDC事件被明确指出对光峰科技盈利释放节奏的影响，进而影响了表观业绩，因此可以认为存在因果关系。",
+            "source_paragraph": "公司真实经营质量在 H1 符合预期。车载已进入收入验证期，盈利能力有望持续向上；C 端已过压力最大时期，当前已经稳步减亏。但 GDC 事件打乱公司盈利释放节奏，且 Q2 体现最为明显，影响表观业绩；期待后续业务剥离后轻装上阵。此外公司当前拟开展新一期回购，并注销此前回购股份，也将对每股收益有一定增厚。",
+            "driver_category": "Revenue",
+            "subject": "GDC 事件打乱光峰科技盈利释放节奏",
+            "object": "影响表观业绩"
+        },
+        "事件8": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "利润"
+                ]
+            },
+            "timeframe": "2024-2026年",
+            "confidence": 0.8,
+            "reasoning": "GDC 影响被提及为导致光峰科技利润预计增长的因素，虽然没有具体光峰科技名称，但利润的变化与GDC影响相关",
+            "source_paragraph": "考虑 GDC 影响，我们预计公司 24-26 年利润 0.8、2.7、3.7 亿（24-26 年前值 1.5、2.",
+            "driver_category": "Revenue",
+            "subject": "GDC 影响",
+            "object": "光峰科技利润预计增长"
+        }
+    }
+}

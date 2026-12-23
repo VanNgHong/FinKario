@@ -1,0 +1,169 @@
+{
+    "key": "2024-09-06-世运电路-华鑫证券",
+    "company": "世运电路",
+    "attributes": [
+        {
+            "head_entity": "世运电路",
+            "relation": " 公司代码",
+            "target_entity": [
+                "603920.SH"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 主要行业",
+            "target_entity": [
+                "元器件"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 当前股价",
+            "target_entity": [
+                "21.68元"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 市值",
+            "target_entity": [
+                "146 亿元"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 风险评估",
+            "target_entity": [
+                "新能源汽车销量不及预期",
+                "下游需求不及预期",
+                "行业竞争加剧",
+                "PCB 产品原材料价格波动",
+                "市场波动"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 主要产品",
+            "target_entity": [
+                "汽车 PCB",
+                "新能源 PCB",
+                "AI 服务器用线路板",
+                "高压厚铜 PCB"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华鑫证券"
+            ]
+        },
+        {
+            "head_entity": "世运电路",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营收",
+                    "利润"
+                ]
+            },
+            "timeframe": "上半年",
+            "confidence": 0.7,
+            "reasoning": "营收的增长通常会导致利润的提升，但段落中没有提及具体世运电路或产品，因此无法标注相关实体",
+            "source_paragraph": "# 上半年营收稳步增长，利润大幅提升",
+            "driver_category": "Revenue",
+            "subject": "上半年营收稳步增长",
+            "object": "利润大幅提升"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "汽车 PCB"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "虽然段落提到布局汽车 PCB与开拓市场之间存在一定的因果关系，但没有明确提及具体世运电路或时间范围，因此信心较低。",
+            "source_paragraph": "# 率先布局汽车 PCB，大力开拓国内外市场",
+            "driver_category": "Strategic Action",
+            "subject": "率先布局汽车 PCB",
+            "object": "大力开拓国内外市场"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "汽车 PCB"
+                ],
+                "指标": [
+                    "市场份额"
+                ]
+            },
+            "timeframe": "2024 年上半年",
+            "confidence": 0.8,
+            "reasoning": "世运电路在汽车 PCB 领域的深耕使其获得了客户的认可，这直接影响了其市场份额的提升。",
+            "source_paragraph": "公司深耕汽车 PCB 领域多年，汽车应用市场是公司目前最大的销售业务板块。公司凭借在汽车 PCB 领域的技术和经验积累，获得了众多优质汽车终端客户的认可，与特斯拉、宝马、小鹏、广汽、长城等品牌保持紧密合作。2024 年上半年，公司进一步导入国内汽车终端客户，吉利极氪、奇瑞知行、理想智驾等客户获得智能驾驶项目定点及进入量产供应。同时，公司持续开拓国内外市场，不断提升市场份额，巩固在汽车 PCB 领域的优势地位。",
+            "driver_category": "Demand",
+            "subject": "世运电路深耕汽车 PCB 领域多年",
+            "object": "获得了众多优质汽车终端客户的认可"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "战略性新产品"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "持续加大研发投入是实现战略性新产品量产的必要条件，但未提及具体世运电路或指标，因此实体部分为空",
+            "source_paragraph": "# 持续加大研发投入，战略性新产品实现量产",
+            "driver_category": "Technology / Innovation",
+            "subject": "持续加大研发投入",
+            "object": "战略性新产品实现量产"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "AI",
+                    "储能"
+                ],
+                "指标": [
+                    "收入",
+                    "EPS",
+                    "股价",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "新能源汽车的快速发展为世运电路拓展AI及储能领域提供了良好的市场环境，因此可以认为这是因果关系。虽然段落中提到的收入、EPS、股价和PE等指标是预测性的，但它们与世运电路未来的发展前景相关联。",
+            "source_paragraph": "公司海外业务广阔，同时积极布局国内新能源 PCB 领域，大力开拓国内外市场，预测公司 2024-2026 年收入分别为53.33、63.46、72.66 亿元，EPS 分别为 0.98、1.21、1.46元，当前股价对应 PE 分别为 22.6、18.3、15.2 倍。在新能源汽车快速发展的背景下，公司进一步拓展 AI 及储能领域等较高成长性赛道，发展前景广阔，维持“买入”投资评级。",
+            "driver_category": "Demand",
+            "subject": "新能源汽车快速发展的背景",
+            "object": "世运电路进一步拓展 AI 及储能领域等较高成长性赛道"
+        }
+    }
+}

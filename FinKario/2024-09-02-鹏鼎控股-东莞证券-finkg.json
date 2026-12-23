@@ -1,0 +1,119 @@
+{
+    "key": "2024-09-02-鹏鼎控股-东莞证券",
+    "company": "鹏鼎控股",
+    "attributes": [
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 公司代码",
+            "target_entity": [
+                "002938.SZ"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 主要行业",
+            "target_entity": [
+                "元器件"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 当前股价",
+            "target_entity": [
+                "35.1元"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 市值",
+            "target_entity": [
+                "830.04亿元"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 风险评估",
+            "target_entity": [
+                "需求不及预期",
+                "技术推进不及预期",
+                "行业竞争加剧"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 主要产品",
+            "target_entity": [
+                "通讯用板",
+                "消费电子及计算机用板",
+                "雷达运算板",
+                "自动驾驶域控制板",
+                "AI服务器"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": " 研报机构",
+            "target_entity": [
+                "东莞证券"
+            ]
+        },
+        {
+            "head_entity": "鹏鼎控股",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "通讯用板",
+                    "消费电子及计算机用板",
+                    "PCB产品"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "上半年",
+            "confidence": 0.8,
+            "reasoning": "终端市场复苏及AI创新推动是导致通讯及消费电子业务有望受益的原因，且提到的收入增长与此相关。虽然未提及具体鹏鼎控股，但因果关系围绕鹏鼎控股展开，符合要求。",
+            "source_paragraph": "终端市场复苏及AI创新推动，通讯及消费电子业务有望受益。公司上半年通讯用板收入87.30亿元，同比增长 $3,\\,68\\%$ ；消费电子及计算机用板收入39.31亿元，同比大幅增长 $36.\\,57\\%$ ，主要受大客户新品发布所推动。随着主要客户端侧AI产品加速落地，相关产品销量有望得到提振，同时预计PCB产品也将向高质、低损耗、高散热、细线路等高阶产品升级，价值量将进一步提升。公司作为大客户PCB核心供应商，通讯及消费电子业务有望深度受益AI浪潮。",
+            "driver_category": "Demand",
+            "subject": "终端市场复苏及AI创新推动",
+            "object": "通讯及消费电子业务有望受益"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "EPS",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2025年",
+            "confidence": 0.7,
+            "reasoning": "虽然段落提到EPS和PE的预期，但没有明确的因果关系，EPS的预期并不直接导致PE的变化，因此推理的信心较低。",
+            "source_paragraph": "投资建议：预计公司2024-2025年EPS分别为1.62和1.92元，对应PE分别为22和19倍。",
+            "driver_category": "Revenue",
+            "subject": "预计鹏鼎控股2024-2025年EPS",
+            "object": "对应PE分别为22和19倍"
+        }
+    }
+}

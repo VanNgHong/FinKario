@@ -1,0 +1,159 @@
+{
+    "key": "2024-08-29-中国海油-国信证券",
+    "company": "中国海油",
+    "attributes": [
+        {
+            "head_entity": "中国海油",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600938.SH"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 主要行业",
+            "target_entity": [
+                "石油开采"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 投资评级",
+            "target_entity": [
+                "优于大市"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 当前股价",
+            "target_entity": [
+                "29.0元"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 风险评估",
+            "target_entity": [
+                "原油价格大幅波动的风险",
+                "自然灾害频发的风险",
+                "地缘政治风险"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 主要产品",
+            "target_entity": [
+                "石油",
+                "天然气"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": " 研报机构",
+            "target_entity": [
+                "国信证券"
+            ]
+        },
+        {
+            "head_entity": "中国海油",
+            "relation": "机构点评数",
+            "target_entity": [
+                "8家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "石油",
+                    "天然气"
+                ],
+                "指标": [
+                    "盈利能力"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.86,
+            "reasoning": "油价上涨带动单位销售收入提升，在产量不变或提升的基础上推动公司盈利能力增强",
+            "source_paragraph": "公司油气净产量再创新高，油价上涨增强盈利能力，桶油成本持续优化。公司2024 年上半年油气销售收入为1851.1 亿元（同比 +22.0%）",
+            "driver_category": "Revenue",
+            "subject": "油价上涨",
+            "object": "增强公司盈利能力"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "油气"
+                ],
+                "指标": [
+                    "海外净产量"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.87,
+            "reasoning": "产量增长归因于新增项目投产，为直接驱动因素",
+            "source_paragraph": "海外净产量114.9 百万桶油当量（同比 +14.2%），主要得益于圭亚那Payara 项目投产的产量贡献。",
+            "driver_category": "Supply",
+            "subject": "圭亚那 Payara 项目投产的产量贡献",
+            "object": "海外净产量同比增长 14.2%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "油气"
+                ],
+                "指标": [
+                    "桶油成本"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "原文中明确表示桶油成本持续优化导致单位成本降低",
+            "source_paragraph": "桶油成本为 27.75 美元/桶油当量（同比 -1.5%），较 2023 年平均成本降低1.08 美元/桶油当量（-3.7%）",
+            "driver_category": "Supply",
+            "subject": "碳氢桶油成本优化",
+            "object": "桶油成本同比下降 1.5%"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "油气"
+                ],
+                "指标": [
+                    "勘探进展",
+                    "开发投产"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.85,
+            "reasoning": "资本开支为直接推动新项目勘探与开发的主要手段，逻辑关系明确",
+            "source_paragraph": "持续增加资本开支力度，勘探开发生产稳步推进。公司2024 年资本开支目标为 1250-1350 亿元，上半年资本开支为 631 亿元，同比增加 66 亿元(+11.7%)",
+            "driver_category": "Strategic Action",
+            "subject": "持续增加资本开支力度",
+            "object": "勘探开发生产稳步推进"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "中期股息"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.78,
+            "reasoning": "公司政策导向直接影响分红策略，结合实际分红表现为佐证",
+            "source_paragraph": "公司重视股东回报，中期股息每股0.74 港元（含税），创历史同期新高。",
+            "driver_category": "Revenue",
+            "subject": "公司重视股东回报",
+            "object": "中期股息每股 0.74 港元，创历史同期新高"
+        }
+    }
+}

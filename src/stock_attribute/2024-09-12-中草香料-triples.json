@@ -1,0 +1,60 @@
+[
+    {
+        "head_entity": "中草香料",
+        "relation": " 公司代码: ",
+        "target_entity": [
+            "920016.BJ"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 主要交易所: ",
+        "target_entity": [
+            "北京证券交易所"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 市值: ",
+        "target_entity": [
+            "新和成",
+            "亚香股份",
+            "爱普股份",
+            "中草香料"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 主要股东: ",
+        "target_entity": [
+            "李莉",
+            "中草新材料",
+            "百荷花香精"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 风险评估: ",
+        "target_entity": [
+            "主要原材料价格波动的风险",
+            "环保风险",
+            "安全生产的风险"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 主要产品: ",
+        "target_entity": [
+            "凉味剂",
+            "天然香料",
+            "合成香料"
+        ]
+    },
+    {
+        "head_entity": "中草香料",
+        "relation": " 研报机构",
+        "target_entity": [
+            "东吴证券"
+        ]
+    }
+]

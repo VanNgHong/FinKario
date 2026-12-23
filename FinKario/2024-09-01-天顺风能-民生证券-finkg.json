@@ -1,0 +1,107 @@
+{
+    "key": "2024-09-01-天顺风能-民生证券",
+    "company": "天顺风能",
+    "attributes": [
+        {
+            "head_entity": "天顺风能",
+            "relation": " 公司代码",
+            "target_entity": [
+                "002531.SZ"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 主要行业",
+            "target_entity": [
+                "电气设备"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 投资评级",
+            "target_entity": [
+                "推荐"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 风险评估",
+            "target_entity": [
+                "政策不及预期",
+                "行业需求不及预期"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 主要产品",
+            "target_entity": [
+                "塔筒",
+                "海工",
+                "叶片及模具",
+                "风电场"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 研报机构",
+            "target_entity": [
+                "民生证券"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": " 当前股价",
+            "target_entity": [
+                "7.17元"
+            ]
+        },
+        {
+            "head_entity": "天顺风能",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "海工"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "业务结构的优化可能会促进海工的放量，但没有明确的天顺风能或指标涉及，因此信心较低",
+            "source_paragraph": "# 业务结构逐步优化，海工有望加速放量",
+            "driver_category": "Strategic Action",
+            "subject": "业务结构逐步优化",
+            "object": "海工有望加速放量"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营收",
+                    "归母净利润",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "天顺风能风塔龙头地位和海工全球布局的稳步推进被认为是天顺风能未来营收和净利润增长的原因，因此形成了因果关系。",
+            "source_paragraph": "投资建议：我们预计公司 2024-2026 年实现营收 81.7/117.3/133.7 亿元，归母净利润分别为 $10.2/16.5/19.7$ 亿元，现价对应 PE 为 13/8/7X，考虑公司风塔龙头地位稳固、海工全球布局稳步推进，维持“推荐”评级。",
+            "driver_category": "Revenue",
+            "subject": "天顺风能风塔龙头地位稳固、海工全球布局稳步推进",
+            "object": "预计天顺风能 2024-2026 年实现营收和归母净利润增长"
+        }
+    }
+}

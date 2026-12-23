@@ -1,0 +1,201 @@
+{
+    "key": "2024-09-01-海信家电-华安证券",
+    "company": "海信家电",
+    "attributes": [
+        {
+            "head_entity": "海信家电",
+            "relation": " 公司代码",
+            "target_entity": [
+                "000921.SZ"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 主要行业",
+            "target_entity": [
+                "家用电器"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 市值",
+            "target_entity": [
+                "337亿元"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 风险评估",
+            "target_entity": [
+                "行业竞争加剧",
+                "原材料成本波动"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 主要产品",
+            "target_entity": [
+                "央空",
+                "家空",
+                "冰洗",
+                "三电"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华安证券"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": " 当前股价",
+            "target_entity": [
+                "24.3元"
+            ]
+        },
+        {
+            "head_entity": "海信家电",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "外销收入"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "Q2 外销提速是导致外销收入同比增长的原因，但段落中未提及具体海信家电或产品，因此实体部分为空。",
+            "source_paragraph": "分区域：我们预计 Q2 内/外销收入同比分别约- $-8\\%/+35\\%$ ，Q1 内/外销我们预计分别同比约 $+19\\%/+20\\%$ ，Q2 外销提速。",
+            "driver_category": "Revenue",
+            "subject": "Q2 外销提速",
+            "object": "外销收入同比增长约 +35%"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "内销的下降可能促使海信家电加大外销力度，从而导致外销增长约 +50%。",
+            "source_paragraph": "1）央空：我们预计 Q2 收入占主营收入 $18\\%$ ，约 40 亿元， $\\mathsf{Y O Y-8\\%}$ ，预计 Q2 内销约个位数下降、外销约 $+50\\%$ ；我们判断 Q2 央空外销相比 Q1 有所提速；",
+            "driver_category": "Revenue",
+            "subject": "预计 Q2 内销约个位数下降",
+            "object": "外销约 +50%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母增量"
+                ]
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "央空的预计是导致归母增量成为最大来源的原因，尽管没有明确的时间范围，但因果关系依然存在",
+            "source_paragraph": "# 利润分析：央空预计仍为归母增量最大来源",
+            "driver_category": "Revenue",
+            "subject": "央空预计",
+            "object": "归母增量最大来源"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "净利率",
+                    "归母净利"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "预计 Q2 净利率持平意味着海信家电在该季度的盈利能力没有显著改善，因此归母净利的增量也会较少，形成因果关系。",
+            "source_paragraph": "冰洗：我们预计 Q2 净利率同比基本持平，预计贡献归母净利增量较少；",
+            "driver_category": "Revenue",
+            "subject": "预计 Q2 净利率同比基本持平",
+            "object": "预计贡献归母净利增量较少"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "2024-01",
+            "confidence": 0.7,
+            "reasoning": "激励落地可能是导致增长中枢稳固的原因，但段落中没有提及具体的海信家电、产品或指标，因此无法提取相关实体",
+            "source_paragraph": "3.激励落地，增长中枢稳固 2024-01-",
+            "driver_category": "Strategic Action",
+            "subject": "激励落地",
+            "object": "增长中枢稳固"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "三电预计在Q2实现盈利，这直接导致了归母净利润的增量，因此可以推断出因果关系",
+            "source_paragraph": "三电：我们预计 Q2 实现盈利，预计贡献归母净利润增量约 0.4 亿元。",
+            "driver_category": "Revenue",
+            "subject": "预计 Q2 实现盈利",
+            "object": "贡献归母净利润增量约 0.4 亿元"
+        },
+        "事件7": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "外销拉动提速被认为是海信家电在压力环境下能够实现优于行业增长的原因，尽管没有具体提到海信家电名称，但可以推测这是与海信家电业绩相关的因果关系。",
+            "source_paragraph": "公司 Q2 压力环境下增长优于行业，外销拉动提速，我们预计下半年“以旧换新”政策或对内销有所拉动，Q4 或有所表现，Q3 仍有待观察。",
+            "driver_category": "Demand",
+            "subject": "外销拉动提速",
+            "object": "海信家电 Q2 增长优于行业"
+        },
+        "事件8": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入",
+                    "归母净利润",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "海信家电中报业绩及行业发展情况是导致盈利预测调整的原因，虽然没有具体提到海信家电名称，但盈利预测的调整与海信家电业绩密切相关",
+            "source_paragraph": "盈利预测：基于公司中报业绩及行业发展情况，我们调整 24-26 年盈利预测。预计 2024-2026 年公司收入 946.08/1031.75/1104.75亿元（前值 984.99/1091.72/1191.95 亿元），同比$+10.5\\%/+9.1\\%/+7.1\\%$ ，归母净利润 $32.69/36.72/40.94$ 亿元（前值34.20/39.35/45.14 亿元），同比 $+15.2\\%/+12.3\\%/+11.5\\%$ ；对应 PE10/9/8X，维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "海信家电中报业绩及行业发展情况",
+            "object": "调整 24-26 年盈利预测"
+        }
+    }
+}

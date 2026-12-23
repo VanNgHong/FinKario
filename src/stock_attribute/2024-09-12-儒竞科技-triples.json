@@ -1,0 +1,76 @@
+[
+    {
+        "head_entity": "提取错误",
+        "relation": " 公司代码: ",
+        "target_entity": [
+            "301525.SZ"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要交易所: ",
+        "target_entity": [
+            "深圳证券交易所"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要行业: ",
+        "target_entity": [
+            "家用电器"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 投资评级: ",
+        "target_entity": [
+            "买入"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 当前股价: ",
+        "target_entity": [
+            "51.97元"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 市值: ",
+        "target_entity": [
+            "儒竞科技"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 目标股价: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 风险评估: ",
+        "target_entity": [
+            "宏观经济下行",
+            "新能源车销量不及预期",
+            "热泵去库不及预期"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 主要产品: ",
+        "target_entity": [
+            "暖通空调及冷冻冷藏设备的变频驱动器及系统控制器",
+            "新能源汽车热管理系统的变频驱动器及控制器",
+            "工业伺服驱动及控制系统的伺服驱动器及伺服电机"
+        ]
+    },
+    {
+        "head_entity": "提取错误",
+        "relation": " 研报机构",
+        "target_entity": [
+            "东吴证券"
+        ]
+    }
+]

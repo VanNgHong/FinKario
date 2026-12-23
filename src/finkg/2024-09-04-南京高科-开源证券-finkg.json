@@ -1,0 +1,146 @@
+{
+    "key": "2024-09-04-南京高科-开源证券",
+    "company": "南京高科",
+    "attributes": [
+        {
+            "head_entity": "南京高科",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600064.SH"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 主要行业",
+            "target_entity": [
+                "园区开发"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 当前股价",
+            "target_entity": [
+                "5.67元"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 市值",
+            "target_entity": [
+                "99.15亿元"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 主要股东",
+            "target_entity": [
+                "南京银行"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 风险评估",
+            "target_entity": [
+                "南京市场销售恢复不及预期",
+                "公司股权投资业务发展不及预期"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 主要产品",
+            "target_entity": [
+                "存储、贷款"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": " 研报机构",
+            "target_entity": [
+                "开源证券"
+            ]
+        },
+        {
+            "head_entity": "南京高科",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营收规模",
+                    "融资成本"
+                ]
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "营收规模的收缩可能导致南京高科在融资方面的优势保持，但因果关系不够明确，推测可能存在其他因素影响融资成本优势",
+            "source_paragraph": "# 南京高科（600064.SH） 营收规模同比收缩，融资成本优势保持",
+            "driver_category": "Revenue",
+            "subject": "营收规模同比收缩",
+            "object": "融资成本优势保持"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "营业收入",
+                    "归母净利润",
+                    "毛利率",
+                    "净利率"
+                ]
+            },
+            "timeframe": "2024年上半年",
+            "confidence": 0.8,
+            "reasoning": "净利率的提升是由于投资净收益与营业收入之比的增长，这直接影响了归母净利润的表现，因此可以认为这是一个因果关系。",
+            "source_paragraph": "南京高科发布 2024 年半年报，2024 年上半年，公司实现营业收入、归母净利润10.44 亿元、10.23 亿元，同比分别- $.62.35\\%$ ， $-11.69\\%$ ；毛利率 $16.92\\%$ ，净利率$98.64\\%$ ，同比分别 $+5.75$ pct、 $+56.55\\mathrm{pct}$ ，净利率大幅提升系投资净收益与营业收入之比大幅增长。我们维持盈利预测，预计 2024-2026 年公司归母净利润分别为19.1、22.1、24.6 亿元，EPS 分别为 1.1、1.3、1.4 元，当前股价对应 PE 估值分别为 5.2、4.5、4.1 倍。公司作为南京区域深耕企业，融资渠道畅通，多元业务协同发展，业绩有望持续改善，故维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "净利率大幅提升系投资净收益与营业收入之比大幅增长",
+            "object": "归母净利润10.23亿元"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "地产业务收入收缩可能导致市政业务的增长，但段落中没有明确提到具体南京高科或产品，因此无法提取相关实体。",
+            "source_paragraph": "# 地产业务收入收缩，市政业务同比高增",
+            "driver_category": "Revenue",
+            "subject": "地产业务收入收缩",
+            "object": "市政业务同比高增"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "融资渠道的畅通是导致融资成本优势保持的原因，但段落中没有提及具体南京高科或产品，因此无法提取相关实体",
+            "source_paragraph": "# $\\bullet$ 融资渠道持续畅通，融资成本优势保持",
+            "driver_category": "Efficiency / Cost",
+            "subject": "融资渠道持续畅通",
+            "object": "融资成本优势保持"
+        }
+    }
+}

@@ -1,0 +1,120 @@
+{
+    "key": "2024-08-30-中曼石油-天风证券",
+    "company": "中曼石油",
+    "attributes": [
+        {
+            "head_entity": "中曼石油",
+            "relation": " 公司代码",
+            "target_entity": [
+                "603619.SH"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 主要行业",
+            "target_entity": [
+                "石油开采"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 投资评级",
+            "target_entity": [
+                "增持"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 当前股价",
+            "target_entity": [
+                "20.5元"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 市值",
+            "target_entity": [
+                "9,228.28百万元",
+                "7,984.00百万元"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 主要股东",
+            "target_entity": [
+                "李春第"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 风险评估",
+            "target_entity": [
+                "油价下跌",
+                "原油产量不及预期",
+                "原油勘探风险"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 主要产品",
+            "target_entity": [
+                "原油"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": " 研报机构",
+            "target_entity": [
+                "天风证券"
+            ]
+        },
+        {
+            "head_entity": "中曼石油",
+            "relation": "机构点评数",
+            "target_entity": [
+                "4家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "原油"
+                ],
+                "指标": []
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "原油产量的提高可能会增强股东对中曼石油的信心，从而导致股东回购，但段落中没有明确提到具体中曼石油，因此无法提取相关中曼石油实体",
+            "source_paragraph": "# 原油产量同比提高，股东回购彰显信心",
+            "driver_category": "Supply",
+            "subject": "原油产量同比提高",
+            "object": "股东回购彰显信心"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "原油"
+                ],
+                "指标": [
+                    "产量"
+                ]
+            },
+            "timeframe": "2024年上半年",
+            "confidence": 0.8,
+            "reasoning": "中曼石油原油产量的增加是与去年同期的产量进行比较得出的，因此可以认为去年同期的产量是导致今年上半年产量增加的原因。",
+            "source_paragraph": "1）生产情况：2024 年上半年，公司原油产量 31.63 万吨，比去年同期增加 4.12 万吨，同比增长 $\\underline{{14.98\\%}}$ 。",
+            "driver_category": "Supply",
+            "subject": "去年同期原油产量",
+            "object": "中曼石油原油产量增加"
+        }
+    }
+}

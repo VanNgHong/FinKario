@@ -1,0 +1,135 @@
+{
+    "key": "2024-09-01-光峰科技-华安证券",
+    "company": "光峰科技",
+    "attributes": [
+        {
+            "head_entity": "光峰科技",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688007.SH"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要行业",
+            "target_entity": [
+                "元器件"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 市值",
+            "target_entity": [
+                "69亿元"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 风险评估",
+            "target_entity": [
+                "车载不及预期",
+                "下游景气波动",
+                "原材料价格大幅波动风险"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 主要产品",
+            "target_entity": [
+                "车载",
+                "影院",
+                "B 端专业显示",
+                "C 端峰米"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华安证券"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": " 当前股价",
+            "target_entity": [
+                "14.9元"
+            ]
+        },
+        {
+            "head_entity": "光峰科技",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "归母净利润",
+                    "扣非归母净利润"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "剥离 GDC 是导致光峰科技 Q2 实际归母净利润下降的主要原因，虽然没有明确提到光峰科技的名称，但可以推测这是与光峰科技财务表现相关的因果关系。",
+            "source_paragraph": "扣非归母净利润和归母净利润差异主因剥离 GDC，其亏损 3735 万计入非经；若剔除 GDC 非经及仲裁费影响，公司 Q2 实际归母净利润 0.19 亿（ $\\mathbf{-70\\%}$ ），扣非 0.28 亿（ $-39\\%$ ）。",
+            "driver_category": "Revenue",
+            "subject": "剥离 GDC",
+            "object": "光峰科技 Q2 实际归母净利润 0.19 亿（-70%）"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "问界 M9",
+                    "享界 S9"
+                ],
+                "指标": [
+                    "收入"
+                ]
+            },
+            "timeframe": "H1",
+            "confidence": 0.8,
+            "reasoning": "问界 M9 大定的突破可能推动了H1的收入增长，表明产品的市场需求强劲，从而导致收入放量",
+            "source_paragraph": "车载：H1 收入 2.4 亿开始放量，其中 Q1/Q2 收入分别 0.5/1.9 亿，公司手握 7 个定点，包括问界车型 2 个，北汽新能源 1 个，比亚迪 2个，华域视觉、奔驰 Smart 精灵#5 概念车。截至目前问界 M9 大定已突破 12 万台，享界 S9 在 8 月进入交付期。",
+            "driver_category": "Revenue",
+            "subject": "问界 M9 大定已突破 12 万台",
+            "object": "H1 收入 2.4 亿开始放量"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "影院"
+                ],
+                "指标": [
+                    "收入",
+                    "净利率"
+                ]
+            },
+            "timeframe": "H1",
+            "confidence": 0.8,
+            "reasoning": "电影大盘的影响直接导致了Q2的环比走弱，虽然中影光峰的收入持平，但其净利率的变化表明经营质量有所改善，整体上与影院的收入情况相关",
+            "source_paragraph": "影院：H1 收入 2.7 亿，其中 Q1/Q2 分别 1.5 亿/1.2 亿，受电影大盘影响 Q2 环比走弱。子公司中影光峰收入持平，净利率 $21\\%(+2\\mathsf{p c t\\,)},$ ，经营质量修复向好。",
+            "driver_category": "Revenue",
+            "subject": "电影大盘影响",
+            "object": "Q2 环比走弱"
+        }
+    }
+}

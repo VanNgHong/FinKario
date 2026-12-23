@@ -1,0 +1,165 @@
+{
+    "key": "2024-08-30-陕西煤业-天风证券",
+    "company": "陕西煤业",
+    "attributes": [
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 公司代码",
+            "target_entity": [
+                "601225.SH"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 主要行业",
+            "target_entity": [
+                "煤炭开采"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 当前股价",
+            "target_entity": [
+                "24.66元"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 市值",
+            "target_entity": [
+                "231,710.50 百万元"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 风险评估",
+            "target_entity": [
+                "煤价大幅波动风险",
+                "经济下行风险",
+                "煤炭供给超预期增长风险",
+                "煤炭进口量超预期增长风险",
+                "电煤需求不及预期风险",
+                "公允价值变动超预期风险"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 主要产品",
+            "target_entity": [
+                "商品煤"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": " 研报机构",
+            "target_entity": [
+                "天风证券"
+            ]
+        },
+        {
+            "head_entity": "陕西煤业",
+            "relation": "机构点评数",
+            "target_entity": [
+                "4家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "业绩"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "公允价值变动被提及为影响业绩环比上涨的主要因素，但未涉及具体陕西煤业或产品，因此无法提取相关陕西煤业实体",
+            "source_paragraph": "# Q2 业绩环比上涨，主要受公允价值变动影响",
+            "driver_category": "Revenue",
+            "subject": "公允价值变动",
+            "object": "业绩环比上涨"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "吨煤"
+                ],
+                "指标": [
+                    "完全成本"
+                ]
+            },
+            "timeframe": "",
+            "confidence": 0.7,
+            "reasoning": "产销量的增长可能导致吨煤的完全成本下滑，但段落中没有提到具体陕西煤业，因此无法确定因果关系的主体。",
+            "source_paragraph": "# 产销量同比增长，吨煤完全成本有所下滑",
+            "driver_category": "Supply",
+            "subject": "产销量同比增长",
+            "object": "吨煤完全成本有所下滑"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "煤炭"
+                ],
+                "指标": [
+                    "售价",
+                    "吨煤利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.8,
+            "reasoning": "煤炭售价的下降直接影响了自产煤的吨煤利润，尽管段落中没有明确提到陕西煤业，但煤炭作为产品和相关指标的变化显示了因果关系",
+            "source_paragraph": "2024H1 煤炭售价 574.96 元/吨，同比-73.46 元吨，降幅 11.33%；原煤单吨完全成本 281.39 元/吨，同比-16.38 元/吨，降幅 5.5%，其中材料费、相关税费均有所减少。2024H1 自产煤吨煤利润为 293.57 元/吨，同比- $.16.28\\%$ 。",
+            "driver_category": "Price & Mix",
+            "subject": "煤炭售价下降",
+            "object": "自产煤吨煤利润下降"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "业绩"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.7,
+            "reasoning": "销量上涨和公允价值变动是导致Q2业绩环比上升的原因，但未提及具体陕西煤业或产品，因此无法提取相关实体",
+            "source_paragraph": "# Q2 业绩环比上升依靠销量上涨和公允价值变动",
+            "driver_category": "Revenue",
+            "subject": "销量上涨和公允价值变动",
+            "object": "Q2 业绩环比上升"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [
+                    "煤"
+                ],
+                "指标": [
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "Q2",
+            "confidence": 0.8,
+            "reasoning": "Q2 自产煤销量和公允价值变动净收益的环比增长被认为是导致单季度归母净利润环比上升的主要原因，尽管没有明确提到陕西煤业名称，但煤作为产品和归母净利润作为指标是相关的",
+            "source_paragraph": "Q2 单季度归母净利润为 59.04 亿元，环比+26.91%，我们认为本次净利润环比上升主要由 Q2 自产煤销量环比+156.59 万吨以及公允价值变动净收益环比+11.94 亿元所致。",
+            "driver_category": "Revenue",
+            "subject": "Q2 自产煤销量环比+156.59 万吨以及公允价值变动净收益环比+11.94 亿元",
+            "object": "单季度归母净利润环比+26.91%"
+        }
+    }
+}

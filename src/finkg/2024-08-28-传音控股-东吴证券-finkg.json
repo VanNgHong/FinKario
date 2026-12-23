@@ -1,0 +1,160 @@
+{
+    "key": "2024-08-28-传音控股-东吴证券",
+    "company": "传音控股",
+    "attributes": [
+        {
+            "head_entity": "传音控股",
+            "relation": " 公司代码",
+            "target_entity": [
+                "688036.SH"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 主要行业",
+            "target_entity": [
+                "通信设备"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 当前股价",
+            "target_entity": [
+                "79.26元"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 市值",
+            "target_entity": [
+                "94,716.56 百万元"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 风险评估",
+            "target_entity": [
+                "汇率风险",
+                "政策波动风险",
+                "行业竞争加剧",
+                "需求增速放缓"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 主要产品",
+            "target_entity": [
+                "智能机",
+                "功能机",
+                "GT 20 Pro",
+                "Dynamic1",
+                "MEGABOOK T16 Pro 2024 Ultra",
+                "G1",
+                "Pocket Go",
+                "XPAD"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": " 研报机构",
+            "target_entity": [
+                "东吴证券"
+            ]
+        },
+        {
+            "head_entity": "传音控股",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": []
+            },
+            "timeframe": "2024年中报",
+            "confidence": 0.7,
+            "reasoning": "段落提到产品结构升级驱动业绩增长，但未具体提及传音控股或产品名称，因此无法提取相关实体。因果关系存在，但信息不足以明确指向特定传音控股或产品。",
+            "source_paragraph": "# 2024 年中报业绩点评：业绩稳健增长，差异化优势下产品结构升级驱动长期成长",
+            "driver_category": "Revenue",
+            "subject": "差异化优势下产品结构升级",
+            "object": "业绩稳健增长"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "智能机",
+                    "功能机",
+                    "GT 20 Pro",
+                    "AI 机器狗Dynamic1",
+                    "AI PC MEGABOOK T16 Pro 2024 Ultra",
+                    "迷你水冷游戏主机 G1",
+                    "AR PC Pocket Go",
+                    "XPAD"
+                ],
+                "指标": [
+                    "毛利率"
+                ]
+            },
+            "timeframe": "2024年上半年",
+            "confidence": 0.8,
+            "reasoning": "传音控股通过拓宽产品品类和结构升级来开拓成长空间，这直接导致了新产品的推出和市场的扩展。",
+            "source_paragraph": "持续拓宽产品品类，结构升级开拓成长空间：分业务看，24H1 智能机293.7 亿元，同增 45.7%，毛利率 20.2%；功能机 26.1 亿元，同减 8.3%，毛利率 27.9%。以此为基础，公司密切追踪新技术、新业态的发展，不断推出新品，开拓成长空间。今年 4 月，旗下 Infinix 发布了首款双芯游戏旗舰机 GT 20 Pro，作为全球首批支持 PUBG 手游 120 帧的机型；6月，TECNO 在COMPUTEX 展出全生态产品，包括AI 机器狗Dynamic1、AI PC MEGABOOK T16 Pro 2024 Ultra、迷你水冷游戏主机 G1 和搭配AR Vision 眼镜的 AR PC Pocket Go 等，展现了产品创新品牌能力；8 月，Infinix 推出首款平板产品 XPAD，内置由 ChatGPT 驱动的 AI 助理 Folax。",
+            "driver_category": "Technology / Innovation",
+            "subject": "持续拓宽产品品类，结构升级开拓成长空间",
+            "object": "传音控股密切追踪新技术、新业态的发展，不断推出新品，开拓成长空间"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "多肤色影像技术",
+                    "Universal Tone"
+                ],
+                "指标": []
+            },
+            "timeframe": "2023年6月",
+            "confidence": 0.8,
+            "reasoning": "与南洋理工大学的战略合作是推动传音控股多肤色影像技术适应东南亚市场的直接因素，表明传音控股在技术创新和市场适应方面的努力",
+            "source_paragraph": "加速多肤色影像技术创新，立足新兴市场提供个性化产品：公司业务主要集中在非洲、南亚、东南亚、中东及拉美等新兴市场国家，基于积累的本地差异化领先优势，积极实施多元化战略布局。公司持续深耕影像赛道，拥有领先的深肤色数据库及独创的影像引擎，开辟多肤色影像技术赛道。今年 6 月，旗下 TECNO 宣布与南洋理工大学达成战略合作，研究东南亚地区肤色特性和人像审美趋势，推动公司多肤色影像技术Universal Tone 适应东南亚市场。此外，针对新兴市场流量成本高、网络不稳定、带宽低、内存配置低等特点，还研发了流量节省、弱网网络连接、内存融合、本地化小语种语音识别、语音降噪等技术。今年 7 月，传音团队在国际机器翻译比赛的「英语-南美西班牙语」、「英语-印地语」等三项赛道夺冠，展现传音 AI 翻译技术向新兴市场本地小语种的布局。",
+            "driver_category": "Technology / Innovation",
+            "subject": "与南洋理工大学达成战略合作",
+            "object": "推动传音控股多肤色影像技术Universal Tone 适应东南亚市场"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "手机"
+                ],
+                "指标": [
+                    "归母净利润",
+                    "市值",
+                    "PE"
+                ]
+            },
+            "timeframe": "2024-2026年",
+            "confidence": 0.8,
+            "reasoning": "阶段性成本压力及外部环境影响是导致盈利预测调整的原因，虽然提到手机业务拓展和产品结构升级可能带来盈利能力提升，但没有直接的因果关系与传音控股相关，因此未列入传音控股实体。",
+            "source_paragraph": "盈利预测与投资评级：考虑到阶段性成本压力及外部环境影响，我们调整盈利预测，预计 24-26 年归母净利润为 57.8/68.4/83.9 亿元（前值为65.1/75.4/88.3 亿元），当前市值对应 PE 分别为 16/14/11 倍。我们看好公司手机业务拓展、产品结构升级带来盈利能力提升，维持“买入”评级。",
+            "driver_category": "Revenue",
+            "subject": "阶段性成本压力及外部环境影响",
+            "object": "调整盈利预测"
+        }
+    }
+}

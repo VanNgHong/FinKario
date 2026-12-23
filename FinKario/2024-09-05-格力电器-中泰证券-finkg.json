@@ -1,0 +1,182 @@
+{
+    "key": "2024-09-05-格力电器-中泰证券",
+    "company": "格力电器",
+    "attributes": [
+        {
+            "head_entity": "格力电器",
+            "relation": " 公司代码",
+            "target_entity": [
+                "000651.SZ"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 主要行业",
+            "target_entity": [
+                "家用电器"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 当前股价",
+            "target_entity": [
+                "40.34元"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 市值",
+            "target_entity": [
+                "223,567 百万元"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 风险评估",
+            "target_entity": [
+                "地产竣工风险",
+                "空调增长不及预期风险",
+                "原材料价格波动风险",
+                "研报信息更新不及时风险"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 主要产品",
+            "target_entity": [
+                "空调",
+                "生活电器",
+                "工业制品",
+                "智能装备",
+                "绿色能源",
+                "其他业务"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": " 研报机构",
+            "target_entity": [
+                "中泰证券"
+            ]
+        },
+        {
+            "head_entity": "格力电器",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "表观增速"
+                ]
+            },
+            "timeframe": "24H1",
+            "confidence": 0.7,
+            "reasoning": "甲供拖累是导致24H1表观增速受影响的原因，但段落中没有提到具体的格力电器或产品，因此无法提取相关实体",
+            "source_paragraph": "# 收入端：24H1 表观增速受甲供拖累，实际主营增长",
+            "driver_category": "Revenue",
+            "subject": "甲供拖累",
+            "object": "24H1 表观增速受影响"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "利润",
+                    "毛利率"
+                ]
+            },
+            "timeframe": "24H1",
+            "confidence": 0.8,
+            "reasoning": "收入结构优化直接导致了毛利率的提升，但段落中没有提到具体的格力电器或产品，因此无法提取相关的格力电器实体",
+            "source_paragraph": "# 利润端：24H1 利润提升主因是收入结构优化带来的毛利率提升",
+            "driver_category": "Revenue",
+            "subject": "收入结构优化",
+            "object": "毛利率提升"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "甲供",
+                    "绿色能源"
+                ],
+                "指标": [
+                    "毛利率"
+                ]
+            },
+            "timeframe": "H1",
+            "confidence": 0.8,
+            "reasoning": "低毛利的甲供和绿色能源业务规模降低是导致整体毛利率提升的原因，虽然提到费用率微跌，但未形成直接因果关系",
+            "source_paragraph": "$\\circled{1}$ 毛利率：H1 公司大部分业务毛利率同比均有回调，但整体毛利率 $+1.7$ ptc，主因是低毛利的甲供和绿色能源业务规模降低，提升公司毛利率。$\\circledcirc$ 费用率：H1 合计费率微跌 0.2pct。",
+            "driver_category": "Efficiency / Cost",
+            "subject": "低毛利的甲供和绿色能源业务规模降低",
+            "object": "整体毛利率 +1.7 ptc"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "合同负债",
+                    "经营活动现金净额"
+                ]
+            },
+            "timeframe": "24H1",
+            "confidence": 0.8,
+            "reasoning": "经营活动现金净额的减少与合同负债的降低存在关联，虽然没有明确提到格力电器或产品，但合同负债的变化影响了现金流的表现",
+            "source_paragraph": "$\\textcircled{1}24H1$ 合同负债（预收经销商货款科目）环比 Q1 下滑 64 亿，24H1 合同负债和23 年底类似。但公司合同负债有 141 亿，后续增长动力仍然充分。$\\textcircled{2}24H1$ 经营活动现金净额同比减少，以及经营现金流入与收入的比例降低，预计跟合同负债降低有关。",
+            "driver_category": "Revenue",
+            "subject": "合同负债降低",
+            "object": "经营活动现金净额同比减少"
+        },
+        "事件5": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "业绩"
+                ]
+            },
+            "timeframe": "H2",
+            "confidence": 0.7,
+            "reasoning": "虽然段落提到格力电器业绩的韧性，但没有具体提到格力电器名称或产品，因此无法提取相关实体。因果关系是基于以旧换新催化可能改善动销的逻辑推理。",
+            "source_paragraph": "总结看，24H1 在消费景气度平淡的背景下公司业绩彰显韧性，H2 随着 9 月以旧换新催化，动销有望好转，全年业绩稳健。",
+            "driver_category": "Revenue",
+            "subject": "9月以旧换新催化",
+            "object": "动销有望好转"
+        },
+        "事件6": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "收入",
+                    "归母净利润"
+                ]
+            },
+            "timeframe": "2024-2026年",
+            "confidence": 0.7,
+            "reasoning": "虽然段落中提到收入和归母净利润的变化，但没有明确的因果关系，且未涉及具体格力电器或产品，因此推理的信心较低。",
+            "source_paragraph": "我们预计公司 24-26 年收入为 2089/2158/2228 亿元（24-26 年前值为 2207/2300/2399 亿元），归母为 323/335/356 亿元（24-26 年前值为 321/344/368 亿元）。",
+            "driver_category": "Revenue",
+            "subject": "预计格力电器收入下降",
+            "object": "归母净利润变化"
+        }
+    }
+}

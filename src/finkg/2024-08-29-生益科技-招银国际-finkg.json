@@ -1,0 +1,169 @@
+{
+    "key": "2024-08-29-生益科技-招银国际",
+    "company": "生益科技",
+    "attributes": [
+        {
+            "head_entity": "生益科技",
+            "relation": " 公司代码",
+            "target_entity": [
+                "600183.SH"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 主要行业",
+            "target_entity": [
+                "元器件"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买进"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 当前股价",
+            "target_entity": [
+                "17.39元"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 市值",
+            "target_entity": [
+                "41,591.5百万元"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 目标股价",
+            "target_entity": [
+                "26.41元"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 主要股东",
+            "target_entity": [
+                "广东广信",
+                "东莞国鸿控股集团"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 风险评估",
+            "target_entity": [
+                "铜价波动",
+                "需求恢复不及预期"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 主要产品",
+            "target_entity": [
+                "CCL",
+                "PCB",
+                "AI服务器",
+                "汽车订单"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": " 研报机构",
+            "target_entity": [
+                "招银国际"
+            ]
+        },
+        {
+            "head_entity": "生益科技",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "铜"
+                ],
+                "指标": [
+                    "业绩"
+                ]
+            },
+            "timeframe": "1H24",
+            "confidence": 0.7,
+            "reasoning": "高铜价可能会影响生益科技的业绩，但段落中没有明确提到具体生益科技，因此未能提取相关生益科技实体",
+            "source_paragraph": "# Solid 1H24 earnings; high copper price to have modest impact in near term",
+            "driver_category": "Revenue",
+            "subject": "高铜价",
+            "object": "对近期业绩产生温和影响"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "CCL",
+                    "Prepreg",
+                    "PCB"
+                ],
+                "指标": [
+                    "销售",
+                    "GPM"
+                ]
+            },
+            "timeframe": "1H24, 1H23",
+            "confidence": 0.85,
+            "reasoning": "CCL和PCB细分市场的增长直接导致了Shengyi的销售增长，且提到的同比增长数据表明了因果关系",
+            "source_paragraph": "By segment, both CCL and PCB segments delivered double-digit growth and margin expansion. Shengyi’s CCL/Prepreg sales increased by $20.7\\%$ YoY with GPM improving by 2.0ppts. PCB revenue increased by $23.5\\%$ YoY with GPM improving by 1.6ppts. Sales from server and auto markets grew; while telecom segment faced ongoing challenges due to soft investments. According to the mgmt., PCB revenue from server market accounted for $38\\%$ of the segment sales in 1H24, up ${\\sim}20\\%$ from 1H23.",
+            "driver_category": "Demand",
+            "subject": "CCL和PCB细分市场的双位数增长和利润率扩张",
+            "object": "Shengyi的CCL/Prepreg销售同比增长20.7%，PCB收入同比增长23.5%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "CCL"
+                ],
+                "指标": [
+                    "GPM",
+                    "ASP"
+                ]
+            },
+            "timeframe": "1H, 2Q, 2024/25E",
+            "confidence": 0.85,
+            "reasoning": "铜价的波动影响了CCL业务的恢复，且Shengyi的CCL GPM在1H有所上升，表明铜价上涨对生益科技业绩有正面影响",
+            "source_paragraph": "CCL business is likely to recover on elevated copper price. 3M LME copper prices peaked above $\\mathsf{U S}\\Phi10\\mathsf{k}/\\mathsf{t}$ in May before retreating to $\\mathsf{U S}\\mathbb{9}\\mathsf{b}/\\mathsf{t}$ by late-July. Current price is $\\mathsf{U S}\\mathbb{\\Phi}9.3\\mathsf{k}/\\mathsf{t}$ . We believe the impact from copper price volatility was mild in 1H (Shengyi’s CCL GPM was up 1.2ppt from 2H23). Based on recent channel check, the downstream saw some material price adjustment starting from 2Q. If copper price maintains at current level, we expect Shengyi’s CCL ASP is likely to increase. We project the company’s overall GPM to be $21.8\\%/23.3\\%$ in 2024/25E (up 2.5ppts and 1.2ppts each year), on higher sales contribution from AI (Shengyi achieved mass shipment in 1H), rising CCL ASP and better consumer sentiment.",
+            "driver_category": "Price & Mix",
+            "subject": "铜价上涨",
+            "object": "CCL业务可能恢复"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "TP",
+                    "NP",
+                    "P/E"
+                ]
+            },
+            "timeframe": "2024/25E",
+            "confidence": 0.7,
+            "reasoning": "AI upside is considered in the valuation, which supports the recommendation to maintain a BUY rating. However, there are no specific companies or products mentioned, and the cause-effect relationship is more about market sentiment rather than a direct causal link.",
+            "source_paragraph": "Maintain BUY with unchanged TP at RMB26.41, implying a $\\sim\\!10\\%$ premium to its 5-year historical avg. forward P/E, considering its AI upside. 2024/25E NP forecasts are slight adjusted by $1\\%/2\\%$ . The stock is currently trading at 1SD below 5-year historical avg. of $26x$ . Maintain BUY. Potential risks include copper price volatility and weaker-than-expected demand recovery.",
+            "driver_category": "Price & Mix",
+            "subject": "AI upside",
+            "object": "Maintain BUY with unchanged TP at RMB26.41"
+        }
+    }
+}

@@ -1,0 +1,154 @@
+{
+    "key": "2024-09-03-双箭股份-海通国际",
+    "company": "双箭股份",
+    "attributes": [
+        {
+            "head_entity": "双箭股份",
+            "relation": " 公司代码",
+            "target_entity": [
+                "002381.SZ"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 主要行业",
+            "target_entity": [
+                "橡胶"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 投资评级",
+            "target_entity": [
+                "优于大市"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 当前股价",
+            "target_entity": [
+                "6.36元"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 市值",
+            "target_entity": [
+                "Rmb2.03bn",
+                "US$0.29bn"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 目标股价",
+            "target_entity": [
+                "10.65元"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 风险评估",
+            "target_entity": [
+                "项目建设进度不及预期",
+                "原材料及产品价格大幅波动",
+                "安全环保风险",
+                "宏观经济下行"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 主要产品",
+            "target_entity": [
+                "输送带"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": " 研报机构",
+            "target_entity": [
+                "海通国际"
+            ]
+        },
+        {
+            "head_entity": "双箭股份",
+            "relation": "机构点评数",
+            "target_entity": [
+                "1家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "Recurring Net Profit",
+                    "Income"
+                ]
+            },
+            "timeframe": "YoY",
+            "confidence": 0.7,
+            "reasoning": "海外市场收入的增加可能导致了经常性净利润的增长，但段落中没有明确提到具体双箭股份或产品，因此无法提取相关双箭股份实体",
+            "source_paragraph": "Recurring Net Profit up $8.94\\%$ YoY, Increase in Income of Overseas Market",
+            "driver_category": "Revenue",
+            "subject": "Increase in Income of Overseas Market",
+            "object": "Recurring Net Profit up 8.94% YoY"
+        },
+        "事件2": {
+            "entities": {
+                "产品": [
+                    "智能型输送带"
+                ],
+                "指标": [
+                    "年产能"
+                ]
+            },
+            "timeframe": "截至 2024 年 6 月 30 日",
+            "confidence": 0.85,
+            "reasoning": "台升双箭股份产能的逐步释放是实现年产能目标的关键因素，且提到的时间范围与项目进度相关联",
+            "source_paragraph": "在建项目进展顺利。公司在建浙江台升智能输送科技有限公司“年产 6000 万平方米智能型输送带项目”，目前该项目一期 3000 万平方米产能已经基本建设完成，将陆续投入生产；截至 2024 年 6 月 30 日，该项目进度 $80\\%$ 。公司输送带收入已连续 14 年蝉联行业第一，台升公司产能将逐步释放进一步助力公司实现年产能 1.5 亿平方米输送带的目标，以满足市场需求，不断巩固市场地位，持续保持竞争优势。",
+            "driver_category": "Supply",
+            "subject": "台升双箭股份产能将逐步释放",
+            "object": "助力双箭股份实现年产能 1.5 亿平方米输送带的目标"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "输送带"
+                ],
+                "指标": []
+            },
+            "timeframe": "近年来",
+            "confidence": 0.8,
+            "reasoning": "国家对环保要求的严格程度直接影响了散货物料输送的转型需求，虽然没有具体提到双箭股份，但输送带作为产品在此背景下受到影响",
+            "source_paragraph": "输送带行业市场空间广阔。近年来，在“碳达峰、碳中和”目标下，国家对环保要求更加严格，推动散货物料输送向绿色低碳转型变得更加迫切；输送带运输散货物料具有更安全、环保、节能以及高效的优势，因此下游客户电力、水泥、港口等行业近年来逐步建设长距离输送带项目，用于替代传统公路运输，未来长距离输送带需求将稳步提升；同时，随着制造业、物流业和采矿业的持续发展，输送带行业市场规模不断扩大。特别是在智能制造、智慧物流等概念的推动下，输送带的市场需求呈现稳步增长态势。",
+            "driver_category": "Demand",
+            "subject": "国家对环保要求更加严格",
+            "object": "推动散货物料输送向绿色低碳转型"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [],
+                "指标": [
+                    "EPS",
+                    "PE",
+                    "目标价"
+                ]
+            },
+            "timeframe": "2024-2026",
+            "confidence": 0.8,
+            "reasoning": "双箭股份作为行业龙头的地位使其获得了估值溢价，这直接影响了对其未来EPS和PE的预测",
+            "source_paragraph": "维持盈利预测与评级。我们预计公司 2024-2026 年 EPS 分别为 0.71、0.85、1.00 元。由于公司是行业龙头，给予一定估值溢价，结合可比公司估值，给予公司 2024 年 15 倍 PE，对应目标价为 10.65 元（维持），维持“优于大市”评级。",
+            "driver_category": "Revenue",
+            "subject": "双箭股份是行业龙头",
+            "object": "给予一定估值溢价"
+        }
+    }
+}

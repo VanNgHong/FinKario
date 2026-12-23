@@ -1,0 +1,35 @@
+[
+    {
+        "head_entity": "中国海油",
+        "relation": " 公司代码: ",
+        "target_entity": [
+            "提取错误"
+        ]
+    },
+    {
+        "head_entity": "中国海油",
+        "relation": " 主要交易所: ",
+        "target_entity": [
+            "上海证券交易所",
+            "深圳证券交易所"
+        ]
+    },
+    {
+        "head_entity": "中国海油",
+        "relation": " 投资评级: ",
+        "target_entity": [
+            "优于大市"
+        ]
+    },
+    {
+        "head_entity": "中国海油",
+        "relation": " 风险评估: ",
+        "target_entity": [
+            "原油价格大幅波动的风险",
+            "自然灾害频发的风险",
+            "新项目投产不及预期的风险",
+            "地缘政治风险",
+            "政策风险"
+        ]
+    }
+]

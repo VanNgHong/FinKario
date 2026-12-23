@@ -1,0 +1,150 @@
+{
+    "key": "2024-08-30-比亚迪-华龙证券",
+    "company": "比亚迪",
+    "attributes": [
+        {
+            "head_entity": "比亚迪",
+            "relation": " 公司代码",
+            "target_entity": [
+                "002594.SZ"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "深圳证券交易所"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 主要行业",
+            "target_entity": [
+                "汽车整车"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 当前股价",
+            "target_entity": [
+                "249.42元"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 市值",
+            "target_entity": [
+                "683,241.09 百万元"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 风险评估",
+            "target_entity": [
+                "行业竞争加剧",
+                "产品销量不及预期",
+                "地缘政治风险",
+                "海外生产基地建设不及预期",
+                "上游原材料涨价",
+                "测算存在误差"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 主要产品",
+            "target_entity": [
+                "新能源汽车"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华龙证券"
+            ]
+        },
+        {
+            "head_entity": "比亚迪",
+            "relation": "机构点评数",
+            "target_entity": [
+                "3家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "指标": [
+                    "费用率",
+                    "归母净利率"
+                ]
+            },
+            "timeframe": "2024Q2",
+            "confidence": 0.9,
+            "reasoning": "明确数据驱动关系，费用率下降直接带动净利率改善",
+            "source_paragraph": "公司费用控制优秀，2024Q2 期间费用率环比-5.04pct至 11.76%，带动归母净利率环比 +1.48pct 至 5.30%",
+            "driver_category": "Efficiency / Cost",
+            "subject": "费用控制优秀（期间费用率环比下降5.04pct至11.76%）",
+            "object": "带动2024Q2归母净利率环比提升1.48pct至5.30%"
+        },
+        "事件2": {
+            "entities": {
+                "指标": [
+                    "单车盈利"
+                ]
+            },
+            "timeframe": "2024Q2",
+            "confidence": 0.88,
+            "reasoning": "在单车营收下降情况下，盈利仍大幅上升，主要逻辑在于费用控制",
+            "source_paragraph": "我们测算公司 2024Q2 单车盈利 0.86 万元，环比 +28.39%，主要系费用下降抵消单车营收降低的负面影响",
+            "driver_category": "Efficiency / Cost",
+            "subject": "费用下降抵消了单车营收下降的影响",
+            "object": "2024Q2 单车盈利环比增长28.39%"
+        },
+        "事件3": {
+            "entities": {
+                "产品": [
+                    "腾势 Z9",
+                    "N9",
+                    "方程豹 豹8",
+                    "仰望 U7"
+                ],
+                "指标": [
+                    "单车均价"
+                ]
+            },
+            "timeframe": "2024H2",
+            "confidence": 0.86,
+            "reasoning": "高端车型具有更高价格，对均价有直接拉升作用",
+            "source_paragraph": "高端车型密集上市有望实现放量，公司 2024H2 单车均价有望提升",
+            "driver_category": "Price & Mix",
+            "subject": "高端车型（腾势 Z9、N9，方程豹豹8、仰望U7）密集上市",
+            "object": "下半年单车均价有望提升"
+        },
+        "事件4": {
+            "entities": {
+                "产品": [
+                    "宋 PLUS DM-i",
+                    "宋 Pro DM-i"
+                ],
+                "指标": [
+                    "海外销量"
+                ]
+            },
+            "timeframe": "2024年及之后",
+            "confidence": 0.88,
+            "reasoning": "产能+车型出海形成双重增长逻辑，支撑明确",
+            "source_paragraph": "市场方面，国内热销车型逐步在海外重点市场上市。2024年 8 月，宋 PLUS DM-i 和宋 Pro DM-i 分别在泰国和墨西哥上市。产能+市场双重推动下，公司海外销量有望持续增长。",
+            "driver_category": "Demand",
+            "subject": "海外产能扩张（泰国工厂投产+巴西、土耳其等地建设）+ 热销车型出海",
+            "object": "公司海外销量有望持续增长"
+        }
+    }
+}

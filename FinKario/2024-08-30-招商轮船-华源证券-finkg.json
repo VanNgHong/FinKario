@@ -1,0 +1,169 @@
+{
+    "key": "2024-08-30-招商轮船-华源证券",
+    "company": "招商轮船",
+    "attributes": [
+        {
+            "head_entity": "招商轮船",
+            "relation": " 公司代码",
+            "target_entity": [
+                "601872.SH"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 主要交易所",
+            "target_entity": [
+                "上海证券交易所"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 主要行业",
+            "target_entity": [
+                "水运"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 投资评级",
+            "target_entity": [
+                "买入"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 当前股价",
+            "target_entity": [
+                "7.51元"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 风险评估",
+            "target_entity": [
+                "分红不及预期",
+                "美联储降息不及预期",
+                "中国经济增长不及预期",
+                "环保及节能减排政策不及预期",
+                "航运市场波动",
+                "经济制裁和出口管制",
+                "地缘政治风险",
+                "汇率波动风险"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 主要产品",
+            "target_entity": [
+                "油轮运输",
+                "散货船运输",
+                "集装箱运输",
+                "滚装船运输"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": " 研报机构",
+            "target_entity": [
+                "华源证券"
+            ]
+        },
+        {
+            "head_entity": "招商轮船",
+            "relation": "机构点评数",
+            "target_entity": [
+                "2家"
+            ]
+        }
+    ],
+    "events": {
+        "事件1": {
+            "entities": {
+                "产品": [
+                    "VLCC"
+                ],
+                "指标": [
+                    "运价"
+                ]
+            },
+            "timeframe": "2024Q4",
+            "confidence": 0.88,
+            "reasoning": "明确指出供给端变化将在第四季度推动 VLCC 运价表现",
+            "source_paragraph": "原油油运旺季通常在 10 月、11 月，非 OPEC 增产叠加 OPEC+ 释产有望利好 VLCC 在 Q4 旺季运价表现",
+            "driver_category": "Price & Mix",
+            "subject": "非 OPEC 增产 + OPEC+释产，原油供给上行",
+            "object": "VLCC 运价旺季表现有望提升"
+        },
+        "事件2": {
+            "entities": {
+                "指标": [
+                    "景气度",
+                    "运价"
+                ]
+            },
+            "timeframe": "未来两年（2024-2026）",
+            "confidence": 0.84,
+            "reasoning": "宏观宽松政策刺激经济，对运输需求带来正向反馈",
+            "source_paragraph": "预计美联储 2024 年年内首次降息，未来两年全球宏观基本面或逐步改善，为干散货航运市场持续带来支撑",
+            "driver_category": "Macro & FX",
+            "subject": "美联储年内首次降息 + 全球宏观基本面改善预期",
+            "object": "干散货市场将获得持续支撑"
+        },
+        "事件3": {
+            "entities": {
+                "指标": [
+                    "净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.87,
+            "reasoning": "市场数据与公司业绩增长直接对应",
+            "source_paragraph": "世界散货海运同比增长5%，中国需求为主要增长动力来源...BDI均值同比大升57%。...散货船运输净利润8.00亿元，同比+125.35%",
+            "driver_category": "Demand",
+            "subject": "干散货市场世界运量同比增长 + 中国需求强劲 + BDI同比上涨57%",
+            "object": "干散货运输板块净利润同比增长125.35%"
+        },
+        "事件4": {
+            "entities": {
+                "指标": [
+                    "净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.85,
+            "reasoning": "行业租金改善支撑公司主要板块盈利稳定",
+            "source_paragraph": "2024H1，油轮市场供需总体继续抽紧，油轮运价呈现波动规律性降低。VLCC 期租租金持续上涨，较去年同期高 17%",
+            "driver_category": "Supply",
+            "subject": "油轮市场供需持续偏紧 + VLCC 期租租金同比提升17%",
+            "object": "油运业务维持强劲盈利能力"
+        },
+        "事件5": {
+            "entities": {
+                "指标": [
+                    "净利润"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.83,
+            "reasoning": "供需结构带来的市场价格支撑传导至公司财务表现",
+            "source_paragraph": "汽车海运贸易量持续增长，国际滚装市场继续保持高位运行...滚装船运输净利润 1.70 亿元，同比 +34.92%",
+            "driver_category": "Revenue",
+            "subject": "高位滚装市场 + 国际汽车海运贸易增长",
+            "object": "滚装船运输净利润同比增长34.92%"
+        },
+        "事件6": {
+            "entities": {
+                "指标": [
+                    "现金分红比率"
+                ]
+            },
+            "timeframe": "2024H1",
+            "confidence": 0.82,
+            "reasoning": "公告数据直接反映现金分红对业绩的匹配比例",
+            "source_paragraph": "2024 年半年度利润分配方案拟每 10 股派发现金红利人民币 1 元...现金红利相当于当期归属于上市公司股东净利润的 32.62%",
+            "driver_category": "Revenue",
+            "subject": "2024年半年度分红计划（10股派1元）",
+            "object": "现金红利占归母净利润比重达32.62%，强化股东回报"
+        }
+    }
+}
